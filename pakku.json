@@ -1,6 +1,6 @@
 {
     "name": "gtdistilled",
-    "version": "0.2.0",
+    "version": "0.2.0a",
     "overrides": [
         "config",
         "kubejs",

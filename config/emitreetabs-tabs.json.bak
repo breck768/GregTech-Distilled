@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "active": 0,
+  "tabs": [
+    {
+      "goal": "gtceu:shaped/lv_chemical_reactor",
+      "batches": 3,
+      "group": 1,
+      "offX": 73.59999999999998,
+      "offY": 13.676911544227895,
+      "zoom": 0
+    },
+    {
+      "goal": "gtceu:shaped/lv_forge_hammer",
+      "batches": 2,
+      "group": 1,
+      "offX": 0.2,
+      "offY": -89.40029985007496,
+      "zoom": 0
+    },
+    {
+      "goal": "gtceu:shaped/lv_macerator",
+      "batches": 4,
+      "name": "Basic Macerator §r",
+      "group": 1,
+      "offX": 94.83333273149191,
+      "offY": -153.7651816891689,
+      "zoom": -2
+    },
+    {
+      "goal": "gtceu:shaped/lv_centrifuge",
+      "batches": 7,
+      "group": 1,
+      "offX": 0.0,
+      "offY": -89.0,
+      "zoom": 0
+    }
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "name": "lv machines",
+      "colour": -9532216
+    }
+  ]
+}

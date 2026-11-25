@@ -18,5 +18,8 @@
     "use_just_zoom_for_spyglass": false,
     "spyglass_overlay": "only_spyglass",
     "spyglass_sounds": "only_spyglass"
+  },
+  "server": {
+    "allow_standalone_zoom": true
   }
 }
