@@ -62,7 +62,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "appliedenergistics2-forge-15.4.11.jar",
+                    "file_name": "appliedenergistics2-forge-15.4.12.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -70,18 +70,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8991/271/appliedenergistics2-forge-15.4.11.jar",
-                    "id": "8991271",
+                    "url": "https://edge.forgecdn.net/files/9357/405/appliedenergistics2-forge-15.4.12.jar",
+                    "id": "9357405",
                     "parent_id": "223794",
                     "hashes": {
-                        "sha1": "e0d777a400fe3c3082681d28de4e7f6a0b3e7b50",
-                        "md5": "96c4467d4d5dec975867d152f02d9bcc"
+                        "sha1": "4e81984691e35c729880a11f72deb52dcc74d41f",
+                        "md5": "5883aefc479c0a8e5fd5530ba782c24a"
                     },
                     "required_dependencies": [
                         "1173950"
                     ],
-                    "size": 8501309,
-                    "date_published": "2026-09-27T15:04:56.180Z"
+                    "size": 8501298,
+                    "date_published": "2026-10-28T22:43:21.800Z"
                 }
             ]
         },
@@ -469,7 +469,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "collective-1.20.1-8.59.jar",
+                    "file_name": "collective-1.20.1-8.88.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -480,16 +480,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9260/738/collective-1.20.1-8.59.jar",
-                    "id": "9260738",
+                    "url": "https://edge.forgecdn.net/files/9754/850/collective-1.20.1-8.88.jar",
+                    "id": "9754850",
                     "parent_id": "342584",
                     "hashes": {
-                        "sha1": "5f676424d9316e3eb56e44e7d67c93a269b4db85",
-                        "md5": "797c471875754e3d98f2dd6c2718167c"
+                        "sha1": "8f67948eaed0744bbc3731fab8d024c0445dc2d1",
+                        "md5": "f3ce1cdde310164f32e77cfffdcf30f2"
                     },
                     "required_dependencies": [],
-                    "size": 893702,
-                    "date_published": "2026-10-19T21:25:44.553Z"
+                    "size": 1131599,
+                    "date_published": "2026-11-22T16:47:42.287Z"
                 }
             ]
         },
@@ -614,7 +614,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "cookingforblockheads-forge-1.20.1-16.0.15.jar",
+                    "file_name": "cookingforblockheads-forge-1.20.1-16.0.16.jar",
                     "mc_versions": [
                         "1.20.1",
                         "1.20"
@@ -623,18 +623,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7454/483/cookingforblockheads-forge-1.20.1-16.0.15.jar",
-                    "id": "7454483",
+                    "url": "https://edge.forgecdn.net/files/9647/269/cookingforblockheads-forge-1.20.1-16.0.16.jar",
+                    "id": "9647269",
                     "parent_id": "231484",
                     "hashes": {
-                        "sha1": "fb53bdb2f667f6289ccd97e807a7fbb7ad93c733",
-                        "md5": "d348d9cbbf76348a724acc16edcc5478"
+                        "sha1": "bec451505c1173cccb6dcd648d8ccf53d72a95cf",
+                        "md5": "6b6e88263749720ade3599c4ba350e3e"
                     },
                     "required_dependencies": [
                         "531761"
                     ],
-                    "size": 837809,
-                    "date_published": "2026-01-13T13:00:11.873Z"
+                    "size": 838573,
+                    "date_published": "2026-11-16T11:40:36.467Z"
                 }
             ]
         },
@@ -886,7 +886,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "emitreetabs-forge-4.0.1.jar",
+                    "file_name": "emitreetabs-forge-6.0.0.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -894,18 +894,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9052/714/emitreetabs-forge-4.0.1.jar",
-                    "id": "9052714",
+                    "url": "https://edge.forgecdn.net/files/9724/793/emitreetabs-forge-6.0.0.jar",
+                    "id": "9724793",
                     "parent_id": "1677804",
                     "hashes": {
-                        "sha1": "e43902ef7d68fdd12e2cd92fcdcad945f752d46d",
-                        "md5": "e745336a385c4651478017cf9013cf5c"
+                        "sha1": "28260aedeb40a81ed5d6036e38cc39dc65f16c77",
+                        "md5": "c4ac93a755a0a44128b81b65f723568c"
                     },
                     "required_dependencies": [
                         "580555"
                     ],
-                    "size": 197415,
-                    "date_published": "2026-10-03T23:14:25.110Z"
+                    "size": 229848,
+                    "date_published": "2026-11-20T23:52:58.357Z"
                 }
             ]
         },
@@ -1179,7 +1179,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "fancymenu_forge_3.9.14_MC_1.20.1.jar",
+                    "file_name": "fancymenu_forge_3.11.0_MC_1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -1187,19 +1187,19 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9002/946/fancymenu_forge_3.9.14_MC_1.20.1.jar",
-                    "id": "9002946",
+                    "url": "https://edge.forgecdn.net/files/9764/716/fancymenu_forge_3.11.0_MC_1.20.1.jar",
+                    "id": "9764716",
                     "parent_id": "367706",
                     "hashes": {
-                        "sha1": "8916c8f2f12a986365148661fb59650950913b32",
-                        "md5": "4a27ef9d0e6b8cc9c32183cf843b99ef"
+                        "sha1": "cf118071ac1aace8f032b14c99a83c175f5a3ea5",
+                        "md5": "17a8188005ba7a3a0cfa358dcc13385b"
                     },
                     "required_dependencies": [
-                        "410295",
-                        "938643"
+                        "938643",
+                        "410295"
                     ],
-                    "size": 26191988,
-                    "date_published": "2026-09-28T19:46:56.223Z"
+                    "size": 38125824,
+                    "date_published": "2026-11-23T01:34:44.570Z"
                 }
             ]
         },
@@ -1790,7 +1790,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "jei-1.20.1-forge-15.74.0.225.jar",
+                    "file_name": "jei-1.20.1-forge-15.75.0.242.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -1798,18 +1798,18 @@
                         "forge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9255/355/jei-1.20.1-forge-15.74.0.225.jar",
-                    "id": "9255355",
+                    "url": "https://edge.forgecdn.net/files/9749/863/jei-1.20.1-forge-15.75.0.242.jar",
+                    "id": "9749863",
                     "parent_id": "238222",
                     "hashes": {
-                        "sha1": "23b92b0ae75edc0c4f9ba1a9fa4bc6c69fa7ce60",
-                        "md5": "edb936af9785f13355c9ac6e7c21bcbc"
+                        "sha1": "ace1b76256d09c47b5c46a94d24056862ab5ae5a",
+                        "md5": "7772a2536efab6b5a5db2d9e97e0d0cd"
                     },
                     "required_dependencies": [
                         "1689768"
                     ],
-                    "size": 6892575,
-                    "date_published": "2026-10-19T13:08:24.990Z"
+                    "size": 6629654,
+                    "date_published": "2026-11-22T11:54:01.307Z"
                 }
             ]
         },
@@ -1831,7 +1831,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "justzoom_forge_3.0.1_MC_1.20.1.jar",
+                    "file_name": "justzoom_forge_3.1.0_MC_1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -1839,18 +1839,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9062/471/justzoom_forge_3.0.1_MC_1.20.1.jar",
-                    "id": "9062471",
+                    "url": "https://edge.forgecdn.net/files/9325/446/justzoom_forge_3.1.0_MC_1.20.1.jar",
+                    "id": "9325446",
                     "parent_id": "561885",
                     "hashes": {
-                        "sha1": "a1b516b8bbdfac03f74b8b884eb2b1aacd8b60fe",
-                        "md5": "0a3bec47d67fdb9be694f88b07b86b1e"
+                        "sha1": "9b421058072bc809457832227d85b7ef268892a2",
+                        "md5": "59027f2363737cf1215db657b367832c"
                     },
                     "required_dependencies": [
                         "410295"
                     ],
-                    "size": 340610,
-                    "date_published": "2026-10-04T19:50:40.610Z"
+                    "size": 355850,
+                    "date_published": "2026-10-25T18:43:39.833Z"
                 }
             ]
         },
@@ -1906,7 +1906,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "kotlinforforge-4.12.0-all.jar",
+                    "file_name": "kotlinforforge-4.13.0-all.jar",
                     "mc_versions": [
                         "1.20.2",
                         "1.20.1",
@@ -1919,16 +1919,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7291/67/kotlinforforge-4.12.0-all.jar",
-                    "id": "7291067",
+                    "url": "https://edge.forgecdn.net/files/9695/363/kotlinforforge-4.13.0-all.jar",
+                    "id": "9695363",
                     "parent_id": "351264",
                     "hashes": {
-                        "sha1": "962fdb760409d6d71cbf079235f1ca94e3863a22",
-                        "md5": "d6a40dede74edbe646b34a1bafd53b4d"
+                        "sha1": "f751c96d858698ddf944cdf45badd0065ddf7e8d",
+                        "md5": "e44f0dfa0c4e1249d6daf1887bdd87ed"
                     },
                     "required_dependencies": [],
-                    "size": 7442998,
-                    "date_published": "2025-12-03T19:47:08.457Z"
+                    "size": 8131545,
+                    "date_published": "2026-11-19T04:26:16.700Z"
                 }
             ]
         },
@@ -2029,7 +2029,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "mezz_config-1.20.1-forge-0.6.8.jar",
+                    "file_name": "mezz_config-1.20.1-forge-0.7.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2037,16 +2037,16 @@
                         "forge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9048/661/mezz_config-1.20.1-forge-0.6.8.jar",
-                    "id": "9048661",
+                    "url": "https://edge.forgecdn.net/files/9527/933/mezz_config-1.20.1-forge-0.7.1.jar",
+                    "id": "9527933",
                     "parent_id": "1689768",
                     "hashes": {
-                        "sha1": "e0e9f46bbd24b44a7046c45ccf6aff0bc0a7b735",
-                        "md5": "c609eaeef43e3aa1fd2795168ddb1747"
+                        "sha1": "10e5446b633bd264e5e61de8e115f6dac4d8062d",
+                        "md5": "89d8d8f4b587c5a64cd9d2f5fab0dddd"
                     },
                     "required_dependencies": [],
-                    "size": 364842,
-                    "date_published": "2026-10-03T15:37:48.390Z"
+                    "size": 387068,
+                    "date_published": "2026-11-09T15:28:08.143Z"
                 }
             ]
         },
@@ -2097,7 +2097,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "modernfix-forge-5.27.89+mc1.20.1.jar",
+                    "file_name": "modernfix-forge-5.28.8-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2105,16 +2105,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9251/675/modernfix-forge-5.27.89+mc1.20.1.jar",
-                    "id": "9251675",
+                    "url": "https://edge.forgecdn.net/files/9791/665/modernfix-forge-5.28.8-mc1.20.1.jar",
+                    "id": "9791665",
                     "parent_id": "790626",
                     "hashes": {
-                        "sha1": "df959e26d3ba4eba37de87155a67ac705dcfdae4",
-                        "md5": "99e2c98c8f5924ff034580ef8f6cdbe5"
+                        "sha1": "cd3f8766aeb138e344a752ac6479f98980344464",
+                        "md5": "e47edc77e82b81a2a1f9157be504e5b6"
                     },
                     "required_dependencies": [],
-                    "size": 1010226,
-                    "date_published": "2026-10-19T02:04:26.650Z"
+                    "size": 1045652,
+                    "date_published": "2026-11-24T14:25:19.640Z"
                 }
             ]
         },
@@ -2172,7 +2172,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "music_control-1.8.3-forge+1.20.1.jar",
+                    "file_name": "music_control-1.8.4-forge-1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2180,18 +2180,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9073/48/music_control-1.8.3-forge+1.20.1.jar",
-                    "id": "9073048",
+                    "url": "https://edge.forgecdn.net/files/9374/992/music_control-1.8.4-forge-1.20.1.jar",
+                    "id": "9374992",
                     "parent_id": "1723184",
                     "hashes": {
-                        "sha1": "9bdd6e0edf40a87f2006f0f836895ff2d3307bd4",
-                        "md5": "b025d9a5a119e6174d7be1ad981beb7d"
+                        "sha1": "f04cb48af50e82fe4cd19b56502a69364859c173",
+                        "md5": "825d67ca5dafa7da080beb7e1c3998c5"
                     },
                     "required_dependencies": [
                         "348521"
                     ],
-                    "size": 1114923,
-                    "date_published": "2026-10-05T20:47:42.463Z"
+                    "size": 1115282,
+                    "date_published": "2026-10-30T16:57:21.237Z"
                 }
             ]
         },
@@ -2598,7 +2598,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "rightclickharvest-forge-4.6.1+1.20.1.jar",
+                    "file_name": "rightclickharvest-forge-4.7.2-1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2606,19 +2606,19 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7508/764/rightclickharvest-forge-4.6.1+1.20.1.jar",
-                    "id": "7508764",
+                    "url": "https://edge.forgecdn.net/files/9751/3/rightclickharvest-forge-4.7.2-1.20.1.jar",
+                    "id": "9751003",
                     "parent_id": "452834",
                     "hashes": {
-                        "sha1": "539bfd7e456eec310707ca577e029fb9ace626c7",
-                        "md5": "67a2061b0afbc0b52df53e65dd44f81d"
+                        "sha1": "df3a22916b37a8c641f39cc1d778d67f18ea8359",
+                        "md5": "bfdb28b5d4793c52ef1a0326c4222bff"
                     },
                     "required_dependencies": [
                         "419699",
                         "623764"
                     ],
-                    "size": 288408,
-                    "date_published": "2026-01-22T20:49:20.343Z"
+                    "size": 288846,
+                    "date_published": "2026-11-22T13:17:45.133Z"
                 }
             ]
         },
@@ -2676,7 +2676,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedbackpacks-1.20.1-3.26.13.2215.jar",
+                    "file_name": "sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2685,18 +2685,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9259/173/sophisticatedbackpacks-1.20.1-3.26.13.2215.jar",
-                    "id": "9259173",
+                    "url": "https://edge.forgecdn.net/files/9758/729/sophisticatedbackpacks-1.20.1-3.26.22.2264.jar",
+                    "id": "9758729",
                     "parent_id": "422301",
                     "hashes": {
-                        "sha1": "ecb007505ab6dde5638677197bbe67b015c208d9",
-                        "md5": "0c894a55ec557c3723bfc77914fff72a"
+                        "sha1": "0942539932930b2f3ccf2e42cdbe5aad6dd1a7fd",
+                        "md5": "67913966bf8d36715dcbdb7b94da53dd"
                     },
                     "required_dependencies": [
                         "618298"
                     ],
-                    "size": 1224477,
-                    "date_published": "2026-10-19T18:37:31.027Z"
+                    "size": 1240374,
+                    "date_published": "2026-11-22T19:27:58.840Z"
                 }
             ]
         },
@@ -2715,7 +2715,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedcore-1.20.1-1.5.13.2415.jar",
+                    "file_name": "sophisticatedcore-1.20.1-1.5.41.2500.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2724,16 +2724,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9259/86/sophisticatedcore-1.20.1-1.5.13.2415.jar",
-                    "id": "9259086",
+                    "url": "https://edge.forgecdn.net/files/9806/985/sophisticatedcore-1.20.1-1.5.41.2500.jar",
+                    "id": "9806985",
                     "parent_id": "618298",
                     "hashes": {
-                        "sha1": "6b5e78f7c4fc2689046f9d252802f4b974524757",
-                        "md5": "ba31c2c6b63da20911c1c7dd80a36c86"
+                        "sha1": "dd2a903250c5d7fd8f5ef5a0ca83babf27303bb6",
+                        "md5": "33c2a0745c24476c398b0a0a5339f228"
                     },
                     "required_dependencies": [],
-                    "size": 1763797,
-                    "date_published": "2026-10-19T18:29:53.743Z"
+                    "size": 1786223,
+                    "date_published": "2026-11-25T08:16:36.953Z"
                 }
             ]
         },
@@ -2792,7 +2792,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "spiceoflife_classic-forge-2.13.jar",
+                    "file_name": "spiceoflife_classic-forge-2.16.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2801,18 +2801,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8832/188/spiceoflife_classic-forge-2.13.jar",
-                    "id": "8832188",
+                    "url": "https://edge.forgecdn.net/files/9422/117/spiceoflife_classic-forge-2.16.jar",
+                    "id": "9422117",
                     "parent_id": "1109288",
                     "hashes": {
-                        "sha1": "d0ed921636aba3c8a235e14187747dce8300f88c",
-                        "md5": "defb1d8c9a4deed2d324a63a277dd6d9"
+                        "sha1": "627b2ff68b3a6deb35b36ed1c6ea7985853ed8ce",
+                        "md5": "59e2af45ace88732b7706d10bba6f2e8"
                     },
                     "required_dependencies": [
                         "419699"
                     ],
-                    "size": 122039,
-                    "date_published": "2026-09-07T18:39:07.640Z"
+                    "size": 127614,
+                    "date_published": "2026-11-03T11:42:37.727Z"
                 }
             ]
         },
