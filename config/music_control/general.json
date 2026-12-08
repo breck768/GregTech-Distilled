@@ -1,6 +1,6 @@
 {
   "timer": {
-    "randomDelay": true,
+    "randomDelay": false,
     "maxDelay": 600
   },
   "event": {

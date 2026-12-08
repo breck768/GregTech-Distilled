@@ -181,7 +181,7 @@
 		{
 			dependencies: ["071A387593153E20"]
 			description: [
-				"This pack features Just Zoom, a highly customizable Zoom mod. Default keybind is Z, configuration menu is B. Also changes the Spyglass in some ways, but these are disabled by default."
+				"This pack features Just Zoom, a highly customizable Zoom mod. Default keybind is C, configuration menu is unbound. Also changes the Spyglass in some ways, but these are disabled by default."
 				""
 				"The keybind zoom is set up to mimic the old Optifine zoom, but you can change this if you wish."
 			]
@@ -219,7 +219,7 @@
 		}
 		{
 			dependencies: ["071A387593153E20"]
-			description: ["This pack features the Carry On mod, which allows you to shit+right click containers or mobs to pick them up. Only works with an empty main hand and offhand."]
+			description: ["This pack features the Carry On mod, which allows you to shift+right click containers or mobs to pick them up. Only works with an empty main hand and offhand."]
 			icon: "minecraft:chest"
 			id: "239D853AE6274ADA"
 			tasks: [{
@@ -233,15 +233,28 @@
 		{
 			dependencies: ["2EA70DD3DC788D0B"]
 			description: ["For those who wish to dive deeper into the food system, Cooking for Blockheads allows you to build multiblock kitchens that make creating new foods as easy as a single click."]
+			icon: "cookingforblockheads:cooking_table"
 			id: "2ADFBCBC7120297D"
 			tasks: [{
-				id: "7ABB2D25A6916625"
-				item: "cookingforblockheads:cooking_table"
-				type: "item"
+				id: "66B0F571347B7671"
+				type: "checkmark"
 			}]
 			title: "Cooking for Blockheads"
 			x: 2.5d
 			y: -2.5d
+		}
+		{
+			dependencies: ["18397A805911A244"]
+			description: ["Forgery includes the ability to crawl, mimicking going prone by smooshing yourself with trapdoor, piston, or similar, all with a keybind in any context. Default bind is Z"]
+			icon: "minecraft:oak_trapdoor"
+			id: "4EF733D7C95455BF"
+			tasks: [{
+				id: "2E1CD24240BD7B81"
+				title: "Crawling"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 2.5d
 		}
 	]
 	title: "Information"

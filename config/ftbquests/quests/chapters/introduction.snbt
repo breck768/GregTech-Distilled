@@ -208,6 +208,7 @@
 			id: "1D81C6B949B81B63"
 			subtitle: "First half of the name comes second."
 			tasks: [{
+				count: 64L
 				id: "50F94BFE4035D3B3"
 				item: "minecraft:cobblestone"
 				type: "item"
@@ -278,7 +279,7 @@
 				""
 				"These require a &6Soft Mallet&r tool as part of their recipe. You can make one with a vanilla sign recipe turned on its side."
 				""
-				"Also, the higher ups are telling me you need to dye them, otherwise your toilet will &cm&4y&6s&et&ae&2r&9i&1o&5u&ds&7l&fy&r no longer be able to flush."
+				"Also, the higher ups are telling me you need to dye them, otherwise your toilet will &cm&4y&6s&et&ae&2r&9i&1o&5u&ds&7l&fy&r cease to function."
 			]
 			icon: "minecraft:red_bed"
 			id: "78FA3DB5BA8D59D5"
