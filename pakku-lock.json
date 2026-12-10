@@ -355,6 +355,47 @@
             ]
         },
         {
+            "pakku_id": "dJpFXHLzsuaf8c7Y",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "chunk-loaders"
+            },
+            "name": {
+                "modrinth": "Chunk Loaders"
+            },
+            "id": {
+                "modrinth": "t1VgucWo"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "chunkloaders-1.2.9-forge-mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20",
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/t1VgucWo/versions/hfQ3VSpz/chunkloaders-1.2.9-forge-mc1.20.1.jar",
+                    "id": "hfQ3VSpz",
+                    "parent_id": "t1VgucWo",
+                    "hashes": {
+                        "sha512": "ee9e73c11c7a5891e26fae4de8631429ce884fe52e66cb5e762377adde549dfd1002d98ef400ace6ae656b29dee0f1da94882cb3ef7962e6b1a648322815a12c",
+                        "sha1": "c93eaf927fc3cc83e951712949ea97cd29a748f0"
+                    },
+                    "required_dependencies": [
+                        "rOUBggPv",
+                        "LN9BxssP"
+                    ],
+                    "size": 155478,
+                    "date_published": "2025-07-31T15:05:40.320443Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "Ik1uaDQAr87v1XB0",
             "type": "MOD",
             "slug": {

@@ -157,4 +157,18 @@ ServerEvents.recipes(event => {
             R: 'gtceu:iron_rod'
         }
     )
+
+    // -- Treated Wood ladder recipe --//
+    event.shaped(
+        '6x minecraft:ladder',
+        [
+            'SMS', 
+            'SSS', 
+            'SHS'  
+        ], {
+            S: 'gtceu:treated_wood_rod', 
+            H: '#gtceu:tools/crafting_hammers',
+            M: '#forge:tools/mallets'
+        }
+    )
 })
