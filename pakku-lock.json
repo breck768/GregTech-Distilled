@@ -2764,6 +2764,81 @@
             ]
         },
         {
+            "pakku_id": "xXRzRNs42HeFJVPx",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "supermartijn642s-config-lib"
+            },
+            "name": {
+                "curseforge": "SuperMartijn642's Config Lib"
+            },
+            "id": {
+                "curseforge": "438332"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/4715/408/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+                    "id": "4715408",
+                    "parent_id": "438332",
+                    "hashes": {
+                        "sha1": "f80f9eed728966adcfbcc848633e789645057281",
+                        "md5": "cbece61946d4e059e90806c19dd66082"
+                    },
+                    "required_dependencies": [],
+                    "size": 206584,
+                    "date_published": "2023-08-21T13:15:54.190Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "9nJSnELftuuE11Jm",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "supermartijn642s-core-lib"
+            },
+            "name": {
+                "curseforge": "SuperMartijn642's Core Lib"
+            },
+            "id": {
+                "curseforge": "454372"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "supermartijn642corelib-1.1.27-forge-mc1.20.1.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10099/173/supermartijn642corelib-1.1.27-forge-mc1.20.1.jar",
+                    "id": "10099173",
+                    "parent_id": "454372",
+                    "hashes": {
+                        "sha1": "e2218c2f3381f395149f40a72aa8598a3c6f70e6",
+                        "md5": "d6a9efd48ed276248c61d83f30b235c8"
+                    },
+                    "required_dependencies": [],
+                    "size": 783485,
+                    "date_published": "2026-12-06T22:30:20.110Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "h6XfDSX2q3lN9lrP",
             "type": "MOD",
             "slug": {
