@@ -313,19 +313,6 @@
 			subtitle: "Hello Hungry"
 			tasks: [
 				{
-					id: "2A8A050DD06B3F33"
-					item: {
-						Count: 1
-						id: "ftbfiltersystem:smart_filter"
-						tag: {
-							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:rawmeats)"
-						}
-					}
-					optional_task: true
-					title: "Any #forge:rawmeats"
-					type: "item"
-				}
-				{
 					id: "4596A90518F8DF78"
 					item: {
 						Count: 1
@@ -336,6 +323,18 @@
 					}
 					optional_task: true
 					title: "Any #forge:seeds"
+					type: "item"
+				}
+				{
+					id: "05C5CC64DEA8998F"
+					item: {
+						Count: 1
+						id: "ftbfiltersystem:smart_filter"
+						tag: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forge:foods)"
+						}
+					}
+					title: "Any #forge:foods"
 					type: "item"
 				}
 			]
