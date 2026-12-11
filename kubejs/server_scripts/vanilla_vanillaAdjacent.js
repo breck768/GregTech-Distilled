@@ -76,6 +76,14 @@ ServerEvents.recipes(event => {
             }
         )
 
+    event.remove({ id: 'gtceu:assembler/rail' })
+    event.recipes.gtceu.assembler('gtceu:assembler/rail')
+        .itemInputs('6x gtceu:iron_rod', '1x minecraft:stick')
+        .circuit(1)
+        .itemOutputs('32x minecraft:rail')
+        .duration(100) 
+        .EUt(30)  
+
     event.recipes.gtceu.assembler('gtceu:assembler/rail_steel')
         .itemInputs('6x gtceu:steel_rod', '1x minecraft:stick')
         .circuit(1)
