@@ -278,7 +278,11 @@
 		}
 		{
 			dependencies: ["071A387593153E20"]
-			description: ["Experience as a mechanic has been disabled in this pack. In its place "]
+			description: [
+				"Experience as a mechanic has been disabled in this pack. In its place, Upgrade Kits can be crafted. Functionally, they behave the same as enchanted books, but are tiered and crafted with materials gated by progression. "
+				""
+				"Vanilla Enchanted Books can still be obtained by trading with villagers and can &8(currently)&r still be found as loot, and enchanting at a table still works, though it only costs lapis now."
+			]
 			icon: {
 				Count: 1
 				id: "minecraft:enchanted_book"

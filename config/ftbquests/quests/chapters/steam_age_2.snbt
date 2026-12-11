@@ -1349,6 +1349,23 @@
 			x: 11.5d
 			y: -4.5d
 		}
+		{
+			dependencies: ["3AD4BFAB06AED60F"]
+			description: [
+				"Compressors allow you to compress ingots into blocks, which most notably means that Anvils are now craftable, meaning that Upgrade Kits are now usable."
+				""
+				"The later tiers of Upgrade Kits require higher tiered materials to craft, but you can still combine lower level kits to create higher level ones. This has the downside of having exponential resource costs that the later tiered crafts do not have, but you should ideally be sitting on or planning on obtaining a large amount of raw materials anyways."
+			]
+			id: "2FB2BFFFC0A0166B"
+			tasks: [{
+				id: "7AE9A9A3DD3FBD7F"
+				item: "minecraft:anvil"
+				type: "item"
+			}]
+			title: "Anvils mean Upgrades!"
+			x: -2.5d
+			y: -2.5d
+		}
 	]
 	title: "&8Ultra Low Voltage&7/&fSteam"
 }
