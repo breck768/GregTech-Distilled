@@ -102,6 +102,8 @@
 				"{@pagebreak}"
 				"&aVanilla ore gen is still present&r, on top of &1GT ore gen&r. This is to augment the early game, as plain GT making caving irrelevant is antithetical to survival Minecraft in my opinion."
 				"Bedrock ore veins are enabled &8but are as of yet unused &r and will be the main method of resource generation. Probably."
+				""
+				"It's worth noting that you will not find vanilla ores specifically, the equivalent GregTech ores generate in place of vanilla ores, but they do generate in the same manner. This is also augmented by the normal generation of some extra ores such as Tin and Silver."
 				"{@pagebreak}"
 				"Weather (rain, fire, etc.) do &4NOT&r cause machines to explode"
 				"On top of this, machine explosions do &4NOT&r cause terrain damage, only delete the machine itself."
