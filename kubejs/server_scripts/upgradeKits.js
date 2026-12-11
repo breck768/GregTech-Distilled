@@ -44,16 +44,73 @@ ServerEvents.recipes(event => {
             T: '#forge:tools/screwdrivers'
         }
     )
+
     // -- Sharpening Kits -- //
     event.shaped(
         global.KITS.sharpening_kit_1(),
         [
-            'HWT',
+            'WHW',
             'DDD',
-            'SWS'
+            'STS'
         ], {
             W: 'gtceu:wrought_iron_plate',
             D: 'gtceu:double_bronze_plate',
+            S: 'gtceu:wrought_iron_screw',
+            H: '#forge:tools/hammers',
+            T: '#forge:tools/screwdrivers'
+        }
+    ),
+    event.shaped(
+        global.KITS.sharpening_kit_2(),
+        [
+            'WHW',
+            'DDD',
+            'STS'
+        ], {
+            W: 'gtceu:wrought_iron_plate',
+            D: 'gtceu:double_steel_plate',
+            S: 'gtceu:wrought_iron_screw',
+            H: '#forge:tools/hammers',
+            T: '#forge:tools/screwdrivers'
+        }
+    ),
+    event.shaped(
+        global.KITS.sharpening_kit_3(),
+        [
+            'WHW',
+            'DDD',
+            'STS'
+        ], {
+            W: 'gtceu:wrought_iron_plate',
+            D: 'gtceu:double_aluminium_plate',
+            S: 'gtceu:wrought_iron_screw',
+            H: '#forge:tools/hammers',
+            T: '#forge:tools/screwdrivers'
+        }
+    ),
+    event.shaped(
+        global.KITS.sharpening_kit_4(),
+        [
+            'WHW',
+            'DDD',
+            'STS'
+        ], {
+            W: 'gtceu:wrought_iron_plate',
+            D: 'gtceu:double_stainless_steel_plate',
+            S: 'gtceu:wrought_iron_screw',
+            H: '#forge:tools/hammers',
+            T: '#forge:tools/screwdrivers'
+        }
+    ),
+    event.shaped(
+        global.KITS.sharpening_kit_5(),
+        [
+            'WHW',
+            'DDD',
+            'STS'
+        ], {
+            W: 'gtceu:wrought_iron_plate',
+            D: 'gtceu:double_titanium_plate',
             S: 'gtceu:wrought_iron_screw',
             H: '#forge:tools/hammers',
             T: '#forge:tools/screwdrivers'
