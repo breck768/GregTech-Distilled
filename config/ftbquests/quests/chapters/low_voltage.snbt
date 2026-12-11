@@ -1015,6 +1015,25 @@
 			x: 9.0d
 			y: -3.0d
 		}
+		{
+			dependencies: ["4D82CECF0A3730C3"]
+			description: [
+				"The LV Assembler allows you to forget about manually eating food... for a cost."
+				""
+				"Those who have played GTNH should feel right at home here, you need to make 20 of a handful of high tier food items to create this item. If you choose not to make this, the last tier of GregTech armor obtainable in IV has an auto feeding capability."
+				""
+				"Despite the comparison, this is &onot&r a healing axe, you do still need to provide food."
+			]
+			id: "731139D2E753340E"
+			optional: true
+			tasks: [{
+				id: "1CB89F944A9F6B66"
+				item: "sophisticatedbackpacks:feeding_upgrade"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -2.0d
+		}
 	]
 	title: "&7Low Voltage"
 }

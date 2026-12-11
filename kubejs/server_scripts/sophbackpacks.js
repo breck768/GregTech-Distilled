@@ -1,5 +1,5 @@
 ServerEvents.recipes(event => {
-    // Backpack Upgrade
+    // Backpack Upgrade Base
     event.remove({ id: 'sophisticatedbackpacks:upgrade_base' })
     event.shaped(
         'sophisticatedbackpacks:upgrade_base',
@@ -13,6 +13,61 @@ ServerEvents.recipes(event => {
             I: 'gtceu:steel_plate'
         }
     )
+
+    // Magnet Upgrade
+    event.remove({ id: 'sophisticatedbackpacks:magnet_upgrade' })
+    event.shaped(
+        'sophisticatedbackpacks:magnet_upgrade',
+        [
+            'PIP', 
+            'IUI', 
+            'RML'  
+        ], {
+            P: 'minecraft:ender_pearl', 
+            U: 'sophisticatedbackpacks:pickup_upgrade',
+            I: 'minecraft:iron_ingot',
+            R: 'minecraft:redstone',
+            M: 'gtceu:lv_item_magnet',
+            L: 'minecraft:lapis_lazuli'
+        }
+    )
+
+    // Advanced Magnet Upgrade
+    event.remove({ id: 'sophisticatedbackpacks:advanced_magnet_upgrade' })
+    event.shaped(
+        'sophisticatedbackpacks:advanced_magnet_upgrade',
+        [
+            'PIP', 
+            'IUI', 
+            'RML'  
+        ], {
+            P: 'minecraft:ender_pearl', 
+            U: 'sophisticatedbackpacks:advanced_pickup_upgrade',
+            I: 'minecraft:iron_ingot',
+            R: 'minecraft:redstone',
+            M: 'gtceu:lv_item_magnet',
+            L: 'minecraft:lapis_lazuli'
+        }
+    )
+
+    // Feeding Upgrade
+    event.remove({ id: 'sophisticatedbackpacks:feeding_upgrade' })
+    event.recipes.gtceu.assembler('sophisticatedbackpacks:assembler/feeding_upgrade')
+        .itemInputs(
+            '20x pamhc2foodextended:rainbowcurryitem',
+            '20x pamhc2foodextended:supremepizzaitem',
+            '20x pamhc2foodextended:beefwellingtonitem',
+            '20x pamhc2foodextended:delightedmealitem',
+            '1x sophisticatedbackpacks:upgrade_base',
+            '20x pamhc2foodextended:heartybreakfastitem',
+            '20x pamhc2foodextended:sausageinbreaditem',
+            '20x pamhc2foodextended:gourmetbeefburgeritem',
+            '20x pamhc2foodextended:honeysoyribsitem'
+            )
+        .itemOutputs('sophisticatedbackpacks:feeding_upgrade')
+        .duration(100) 
+        .EUt(30)  
+
     // Adapted from Monifactory at https://github.com/Omicron-Industries/Monifactory/blob/main/kubejs/server_scripts/mods/Sophisticated_Storage.js
     const sophBackpacksMaterials = [
         ["", null, null],
