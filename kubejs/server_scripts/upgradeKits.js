@@ -3,7 +3,7 @@
 ServerEvents.recipes(event => {
     // -- Reinforcing Kits -- //
     event.shaped(
-        Item.of('minecraft:enchanted_book', "{CustomModelData:664011,display:{Lore:['{\"translate\":\"kubejs.upgrades.unbreaking\",\"fallback\":\"Reinforced Bracing\",\"color\":\"aqua\",\"italic\":false}'],Name:'{\"translate\":\"kubejs.upgrades.upgradeKit\",\"fallback\":\"Upgrade Kit\",\"italic\":false}'}}").enchant('minecraft:unbreaking', 1),
+        global.KITS.reinforced_kit_1(),
         [
             'HWT',
             'DDD',
@@ -17,7 +17,7 @@ ServerEvents.recipes(event => {
         }
     ),
     event.shaped(
-        Item.of('minecraft:enchanted_book', "{CustomModelData:664012,display:{Lore:['{\"translate\":\"kubejs.upgrades.unbreaking\",\"fallback\":\"Reinforced Bracing\",\"color\":\"aqua\",\"italic\":false}'],Name:'{\"translate\":\"kubejs.upgrades.upgradeKit\",\"fallback\":\"Upgrade Kit\",\"italic\":false}'}}").enchant('minecraft:unbreaking', 2),
+        global.KITS.reinforced_kit_2(),
         [
             'HWT',
             'DDD',
@@ -31,7 +31,7 @@ ServerEvents.recipes(event => {
         }
     ),
     event.shaped(
-        Item.of('minecraft:enchanted_book', "{CustomModelData:664013,display:{Lore:['{\"translate\":\"kubejs.upgrades.unbreaking\",\"fallback\":\"Reinforced Bracing\",\"color\":\"aqua\",\"italic\":false}'],Name:'{\"translate\":\"kubejs.upgrades.upgradeKit\",\"fallback\":\"Upgrade Kit\",\"italic\":false}'}}").enchant('minecraft:unbreaking', 3),
+        global.KITS.reinforced_kit_3(),
         [
             'HWT',
             'DDD',
@@ -39,6 +39,21 @@ ServerEvents.recipes(event => {
         ], {
             W: 'gtceu:wrought_iron_plate',
             D: 'gtceu:double_aluminium_plate',
+            S: 'gtceu:wrought_iron_screw',
+            H: '#forge:tools/hammers',
+            T: '#forge:tools/screwdrivers'
+        }
+    )
+    // -- Sharpening Kits -- //
+    event.shaped(
+        global.KITS.sharpening_kit_1(),
+        [
+            'HWT',
+            'DDD',
+            'SWS'
+        ], {
+            W: 'gtceu:wrought_iron_plate',
+            D: 'gtceu:double_bronze_plate',
             S: 'gtceu:wrought_iron_screw',
             H: '#forge:tools/hammers',
             T: '#forge:tools/screwdrivers'

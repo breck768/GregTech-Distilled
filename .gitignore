@@ -17,6 +17,7 @@ modernfix/
 ldlib/
 coremods/
 justzoom_instance_data/
+data/
 
 defaultoptions.journal.json
 pakku.jar

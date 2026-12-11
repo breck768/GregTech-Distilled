@@ -6,6 +6,11 @@
   "overrides": [
     { "predicate": { "custom_model_data": 664011 }, "model": "kubejs:item/reinforced_kit_1" },
     { "predicate": { "custom_model_data": 664012 }, "model": "kubejs:item/reinforced_kit_2" },
-    { "predicate": { "custom_model_data": 664013 }, "model": "kubejs:item/reinforced_kit_3" }
+    { "predicate": { "custom_model_data": 664013 }, "model": "kubejs:item/reinforced_kit_3" },
+    { "predicate": { "custom_model_data": 664021 }, "model": "kubejs:item/sharpening_kit_1" },
+    { "predicate": { "custom_model_data": 664022 }, "model": "kubejs:item/sharpening_kit_2" },
+    { "predicate": { "custom_model_data": 664023 }, "model": "kubejs:item/sharpening_kit_3" },
+    { "predicate": { "custom_model_data": 664024 }, "model": "kubejs:item/sharpening_kit_4" },
+    { "predicate": { "custom_model_data": 664025 }, "model": "kubejs:item/sharpening_kit_5" }
   ]
 }
