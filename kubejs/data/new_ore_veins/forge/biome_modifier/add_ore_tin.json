@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "new_ore_veins:ore_tin",
+  "step": "underground_ores"
+}
