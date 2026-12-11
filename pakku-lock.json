@@ -2186,6 +2186,49 @@
             ]
         },
         {
+            "pakku_id": "1YqbC5e6qhpKyjJJ",
+            "pakku_links": [
+                "8b2y77ALxqDv3aYX"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "nostalgic-tweaks"
+            },
+            "name": {
+                "curseforge": "Nostalgic Tweaks (Fabric/NeoForge)"
+            },
+            "id": {
+                "curseforge": "592465"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "NostalgicTweaks-mc1.20.1-Forge-2.0.0-beta.922.jar",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20"
+                    ],
+                    "loaders": [
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/6800/425/NostalgicTweaks-mc1.20.1-Forge-2.0.0-beta.922.jar",
+                    "id": "6800425",
+                    "parent_id": "592465",
+                    "hashes": {
+                        "sha1": "2397da9f342811b0fdf889c43ca0416459f02325",
+                        "md5": "6560b8208654fa0a62a004cfe1728eb5"
+                    },
+                    "required_dependencies": [
+                        "419699"
+                    ],
+                    "size": 11500683,
+                    "date_published": "2025-07-22T20:24:29.763Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "OptG88Gmvgz4biMR",
             "type": "MOD",
             "slug": {

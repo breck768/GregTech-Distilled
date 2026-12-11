@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/enchanted_book"
+  },
+  "overrides": [
+    { "predicate": { "custom_model_data": 664011 }, "model": "kubejs:item/reinforced_kit_1" },
+    { "predicate": { "custom_model_data": 664012 }, "model": "kubejs:item/reinforced_kit_2" },
+    { "predicate": { "custom_model_data": 664013 }, "model": "kubejs:item/reinforced_kit_3" }
+  ]
+}
