@@ -276,6 +276,29 @@
 			x: -1.5d
 			y: -3.0d
 		}
+		{
+			dependencies: ["071A387593153E20"]
+			description: ["Experience as a mechanic has been disabled in this pack. In its place "]
+			icon: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:protection"
+						lvl: 4s
+					}]
+				}
+			}
+			id: "0F64312E6F4D7041"
+			subtitle: "Where is my experience bar??"
+			tasks: [{
+				id: "031078AD91C01089"
+				title: "Upgrade Kits"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -1.5d
+		}
 	]
 	title: "Information"
 }
