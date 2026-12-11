@@ -7,3 +7,6 @@ Direct download:
 3. Play
 
 To download directly from the repo to build it manually, use Pakku (https://github.com/juraj-hrivnak/Pakku)
+
+## Contributors:
+Flyte-less: Upgrade kit scripts/textures/etc
