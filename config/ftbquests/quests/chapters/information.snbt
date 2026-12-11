@@ -28,6 +28,7 @@
 			id: "1FC8CCB8307D85C2"
 			rewards: [{
 				command: "/tellraw @p {\"text\":\"Discord Server Link\",\"underlined\":\"true\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://discord.gg/sDJjdbQdet\"}}"
+				elevate_perms: true
 				id: "62580E417C1024F8"
 				title: "Discord Server Invite (posts in chat)"
 				type: "command"
