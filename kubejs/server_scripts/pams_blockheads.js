@@ -1,6 +1,8 @@
 ServerEvents.recipes(event => {
     // Pams
     event.remove({ id: 'pamhc2crops:paper_x2_paper_plants' })
+    event.remove({ id: 'pamhc2foodcore:bread_dough' })
+    event.remove({ id: 'pamhc2crops:bread_grain' })
 
     // Tools
     event.remove({ id: 'pamhc2foodcore:tool_cuttingboard' })

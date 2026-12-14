@@ -60,3 +60,49 @@ BlockEvents.rightClicked(event => {
         event.cancel();
     }
 });
+
+// Chunkloader recipes
+ServerEvents.recipes(event => {
+    event.remove({ id: 'chunkloaders:basic_chunk_loader' })
+    event.shaped(
+        'chunkloaders:basic_chunk_loader',
+        [
+            'POP', 
+            'OWO', 
+            'POP'  
+        ], {
+            P: 'gtceu:iron_plate',
+            O: 'minecraft:obsidian',
+            W: 'gtceu:lv_world_accelerator'
+        }
+    )
+
+    event.remove({ id: 'chunkloaders:advanced_chunk_loader' })
+    event.shaped(
+        'chunkloaders:advanced_chunk_loader',
+        [
+            'POP', 
+            'OWO', 
+            'POP'  
+        ], {
+            P: 'minecraft:blaze_powder',
+            O: 'gtceu:rose_gold_plate',
+            W: 'chunkloaders:basic_chunk_loader'
+        }
+    )
+
+    event.remove({ id: 'chunkloaders:ultimate_chunk_loader' })
+    event.shaped(
+        'chunkloaders:ultimate_chunk_loader',
+        [
+            'PDP', 
+            'OWO', 
+            'PDP'  
+        ], {
+            P: 'minecraft:redstone',
+            O: 'minecraft:ender_eye',
+            W: 'chunkloaders:advanced_chunk_loader',
+            D: 'gtceu:diamond_lens'
+        }
+    )
+})
