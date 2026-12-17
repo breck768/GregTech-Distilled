@@ -1,7 +1,7 @@
 {
   "timer": {
     "randomDelay": false,
-    "maxDelay": 450
+    "maxDelay": 600
   },
   "event": {
     "creativeEventFallback": true,

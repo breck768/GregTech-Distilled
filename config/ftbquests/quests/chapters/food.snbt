@@ -1,0 +1,3174 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "food"
+	group: "0F45EAB5FD870311"
+	icon: "pamhc2foodextended:pepperonipizzaitem"
+	id: "498FBD601EF94577"
+	images: [
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/2"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.0d
+			y: -19.5d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.0d
+			y: -18.5d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/4"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.0d
+			y: -17.5d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/5"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.0d
+			y: -16.5d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/6"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.0d
+			y: -15.5d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/7"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.0d
+			y: -14.5d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/9"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.0d
+			y: -13.5d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/11"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.0d
+			y: -12.5d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/15"
+			rotation: 0.0d
+			width: 1.0d
+			x: -14.0d
+			y: -11.5d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/2"
+			rotation: 0.0d
+			width: 1.0d
+			x: -18.0d
+			y: 0.5d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/3"
+			rotation: 0.0d
+			width: 1.0d
+			x: -18.0d
+			y: 1.5d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/5"
+			rotation: 0.0d
+			width: 1.0d
+			x: -18.0d
+			y: 4.0d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/6"
+			rotation: 0.0d
+			width: 1.0d
+			x: -18.0d
+			y: 6.5d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/7"
+			rotation: 0.0d
+			width: 1.0d
+			x: -18.0d
+			y: 8.0d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/8"
+			rotation: 0.0d
+			width: 1.0d
+			x: -18.0d
+			y: 9.0d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/10"
+			rotation: 0.0d
+			width: 1.0d
+			x: -18.0d
+			y: 10.0d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/12"
+			rotation: 0.0d
+			width: 1.0d
+			x: -18.0d
+			y: 11.0d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/13"
+			rotation: 0.0d
+			width: 1.0d
+			x: -18.0d
+			y: 12.0d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:item/programmed_circuit/15"
+			rotation: 0.0d
+			width: 1.0d
+			x: -18.0d
+			y: 13.0d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"This questline is not required for progression, it just offers a visual representation of the food in the pack and the requirements for any supplemental tools or items."
+				""
+				"This is helpful for those who want to easily find the best foods, or those wishing to max out their health."
+				""
+				"For the players that want to eat all of the foods for health, this page does not act as a &ochecklist&r for these foods. If you want an exhaustive list of foods that have yet to be consumed, search \"not yet eaten\" in EMI."
+			]
+			id: "2A9C9E9F411E268B"
+			size: 6.0d
+			tasks: [{
+				id: "55F69933DFD80864"
+				title: "Food"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			id: "7A7C9D3ED66AC8E0"
+			tasks: [{
+				id: "5D1528DE26953208"
+				item: "minecraft:cooked_cod"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -15.5d
+		}
+		{
+			id: "405B50D6ED94A1FC"
+			tasks: [{
+				id: "5729FF93E0EB6D55"
+				item: "minecraft:mutton"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -18.5d
+		}
+		{
+			id: "003C02CC7001882C"
+			tasks: [{
+				id: "430FDDDB9A3770CC"
+				item: "minecraft:spider_eye"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -18.5d
+		}
+		{
+			id: "34AB911961AD4797"
+			tasks: [{
+				id: "509C510F05861C1A"
+				item: "minecraft:rotten_flesh"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -16.5d
+		}
+		{
+			id: "5BE5EA1FD0788A15"
+			tasks: [{
+				id: "56600019090789CF"
+				item: "minecraft:pumpkin_pie"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -13.5d
+		}
+		{
+			id: "228CC5C8349D1E49"
+			tasks: [{
+				id: "5E6787D0F0538135"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -15.5d
+		}
+		{
+			id: "44FBC564AE815250"
+			tasks: [{
+				id: "0DD88B93FBCD2CB0"
+				item: "minecraft:pufferfish"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -19.5d
+		}
+		{
+			id: "4438B4605CAF45D6"
+			tasks: [{
+				id: "3549CFF107F8EFC3"
+				item: "minecraft:salmon"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -18.5d
+		}
+		{
+			id: "41758FB8956290B8"
+			tasks: [{
+				id: "6D6072B35700E69D"
+				item: "minecraft:cod"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -18.5d
+		}
+		{
+			id: "4DA59AC2FC97CA02"
+			tasks: [{
+				id: "7007F5EC9FC622E7"
+				item: "minecraft:cooked_beef"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -13.5d
+		}
+		{
+			description: ["Spice of life does not actually track cake, so it will always replenish 14 hunger"]
+			id: "5CAB1B93172445AE"
+			tasks: [{
+				id: "650D41F0CA9CD865"
+				item: "minecraft:cake"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -11.5d
+		}
+		{
+			id: "4B17656D5AD7234A"
+			tasks: [{
+				id: "76AF7AD3289398DC"
+				item: "minecraft:cookie"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -18.5d
+		}
+		{
+			id: "3F46A39BA01D7A29"
+			tasks: [{
+				id: "3193F0EE81680218"
+				item: "minecraft:dried_kelp"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -19.5d
+		}
+		{
+			id: "6A7F778AF4957D12"
+			tasks: [{
+				id: "3BA5C6143488DDC9"
+				item: "minecraft:beetroot"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -19.5d
+		}
+		{
+			id: "6BA4F3E45409D42B"
+			tasks: [{
+				id: "073FA36ADC195B35"
+				item: "minecraft:poisonous_potato"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -18.5d
+		}
+		{
+			id: "7FE0200FFB46906F"
+			tasks: [{
+				id: "4A007CA5E4535A0A"
+				item: "minecraft:baked_potato"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -15.5d
+		}
+		{
+			id: "531A69692DD2EC5F"
+			tasks: [{
+				id: "25C163BFAA0C183B"
+				item: "minecraft:potato"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -19.5d
+		}
+		{
+			id: "6A10566F180EB9AC"
+			tasks: [{
+				id: "10D0A0CC398B4F27"
+				item: "minecraft:beef"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -17.5d
+		}
+		{
+			id: "0161FB7C818BE3E7"
+			tasks: [{
+				id: "01E851D3AF27D3C7"
+				item: "minecraft:cooked_porkchop"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -13.5d
+		}
+		{
+			id: "27F743F68AD16947"
+			tasks: [{
+				id: "05DEE50F4B23271C"
+				item: "minecraft:porkchop"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -17.5d
+		}
+		{
+			description: ["Note that this is obtainable through crafting."]
+			id: "0B120F7A75DD5D44"
+			tasks: [{
+				id: "5157B3F214C56A9E"
+				item: "minecraft:enchanted_golden_apple"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -16.5d
+		}
+		{
+			id: "3FC14C16688E2675"
+			tasks: [{
+				id: "59B9E28ED63F283E"
+				item: "minecraft:melon_slice"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -18.5d
+		}
+		{
+			id: "6C1C440D299B3668"
+			tasks: [{
+				id: "4CE536659B59C560"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -16.5d
+		}
+		{
+			id: "3152DC1A03E6220F"
+			tasks: [{
+				id: "0E5F57D7D03F52A9"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -16.5d
+		}
+		{
+			id: "4070F92CCFA95A0D"
+			tasks: [{
+				id: "1769CD80394F4D58"
+				item: "minecraft:sweet_berries"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -18.5d
+		}
+		{
+			id: "1A30CC9B7574A362"
+			tasks: [{
+				id: "250E6888C1F5C727"
+				item: "minecraft:golden_carrot"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -14.5d
+		}
+		{
+			id: "5FFE56FCFCC80C11"
+			tasks: [{
+				id: "5ECB0568A513F17C"
+				item: "minecraft:glow_berries"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -18.5d
+		}
+		{
+			id: "00707CC36A68881F"
+			tasks: [{
+				id: "72E502F485DE017C"
+				item: "minecraft:carrot"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -17.5d
+		}
+		{
+			id: "679AB6F1204EBB53"
+			tasks: [{
+				id: "29F8177BA82825E9"
+				item: "minecraft:chorus_fruit"
+				type: "item"
+			}]
+			x: -9.0d
+			y: -16.5d
+		}
+		{
+			id: "221B051F8FC167B7"
+			tasks: [{
+				id: "487100A86E9E267D"
+				item: "minecraft:cooked_mutton"
+				type: "item"
+			}]
+			x: -12.0d
+			y: -14.5d
+		}
+		{
+			id: "06B9BF8CE418DB80"
+			tasks: [{
+				id: "1FA79823655438F8"
+				item: "minecraft:chicken"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -18.5d
+		}
+		{
+			id: "6C2FBB1A92D30349"
+			tasks: [{
+				id: "37A6EF10E96A943D"
+				item: "minecraft:cooked_rabbit"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -15.5d
+		}
+		{
+			id: "78428BE2CB6619C6"
+			tasks: [{
+				id: "0D27E329E46FD1BE"
+				item: "minecraft:rabbit"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -17.5d
+		}
+		{
+			id: "3E4C18E785170595"
+			tasks: [{
+				id: "6B9B0233C841647A"
+				item: "minecraft:cooked_chicken"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -14.5d
+		}
+		{
+			id: "03B83963D5818D22"
+			tasks: [{
+				id: "44D2E90147C1C9C2"
+				item: "minecraft:cooked_salmon"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -14.5d
+		}
+		{
+			id: "4F33AA5DCA3CBF1D"
+			tasks: [{
+				id: "28438BF12805B546"
+				item: "minecraft:tropical_fish"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -19.5d
+		}
+		{
+			id: "5B931378DD311C6F"
+			tasks: [{
+				id: "4875D57170107584"
+				item: "minecraft:rabbit_stew"
+				type: "item"
+			}]
+			x: -13.0d
+			y: -12.5d
+		}
+		{
+			id: "10A3150DADB21F0C"
+			tasks: [{
+				id: "4ECD75D8A2240712"
+				item: "minecraft:beetroot_soup"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -14.5d
+		}
+		{
+			description: ["Only one type of stew is necessary to eat for gaining hearts."]
+			id: "084896DD0232368B"
+			tasks: [{
+				id: "034B376B60939127"
+				item: {
+					Count: 1
+					id: "minecraft:suspicious_stew"
+					tag: {
+						Effects: [{
+							EffectDuration: 7
+							EffectId: 23
+							"forge:effect_id": "minecraft:saturation"
+						}]
+					}
+				}
+				type: "item"
+			}]
+			x: -7.0d
+			y: -14.5d
+		}
+		{
+			id: "7582A5A634EE8D0F"
+			tasks: [{
+				id: "1F753B3210C20B00"
+				item: "minecraft:honey_bottle"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -14.5d
+		}
+		{
+			id: "065C12BD8512D2CF"
+			tasks: [{
+				id: "5B6DF5F8487D5D54"
+				item: "minecraft:mushroom_stew"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -13.5d
+		}
+		{
+			id: "2244388023801AAC"
+			size: 3.0d
+			tasks: [{
+				id: "6ECF1F8243440486"
+				title: "Vanilla Foods"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: -22.5d
+		}
+		{
+			description: ["Most of these aren't even conventional foods"]
+			id: "2E6E8A4CD0FC6720"
+			size: 3.0d
+			tasks: [{
+				id: "0CE9F6BE39F3356C"
+				title: "GregTech Foods"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: -22.5d
+		}
+		{
+			description: ["This drink can only be found as chest loot."]
+			id: "4D3CF0F88D3C8453"
+			tasks: [{
+				id: "3C7F8D31B540E7E8"
+				item: "gtceu:purple_drink"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -19.5d
+		}
+		{
+			id: "0039323154495DEA"
+			tasks: [{
+				id: "75D4B59A96D0C40F"
+				item: "gtceu:dough"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -19.5d
+		}
+		{
+			description: ["Rather than replenishing hunger, this pill cures most hazard related ailments you may have."]
+			id: "4F9A52258447984F"
+			tasks: [{
+				id: "038CB433F20AA261"
+				item: "gtceu:paracetamol_pill"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -19.5d
+		}
+		{
+			description: ["Rather than replenishing hunger, this pill cures any Carginogenic illness you may have."]
+			id: "7DC2A42CAD8E9DD0"
+			tasks: [{
+				id: "3F1B555654C220F4"
+				item: "gtceu:rad_away_pill"
+				type: "item"
+			}]
+			x: 10.5d
+			y: -19.5d
+		}
+		{
+			description: ["These are non consumable items that are used to create various Pam's foods."]
+			id: "6EF42B8A8E8ECCB7"
+			size: 2.0d
+			tasks: [{
+				id: "267EA4653D3AD935"
+				title: "Tools of the Trade"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: -33.5d
+		}
+		{
+			id: "42370927523CFDBE"
+			tasks: [{
+				id: "11A2201B7BB7409F"
+				item: "pamhc2foodcore:skilletitem"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -30.5d
+		}
+		{
+			id: "705823BC4AE5845C"
+			tasks: [{
+				id: "74B63681BE6D1139"
+				item: "pamhc2foodcore:saucepanitem"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -31.0d
+		}
+		{
+			id: "3443C73274F1AEDC"
+			tasks: [{
+				id: "502AAA9EC1C0E3B4"
+				item: "pamhc2foodcore:rolleritem"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -30.5d
+		}
+		{
+			id: "76053FFEEA9F51FA"
+			tasks: [{
+				id: "77A9E9E7E510268F"
+				item: "pamhc2foodcore:mixingbowlitem"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -29.5d
+		}
+		{
+			id: "4847617508EDFC1B"
+			tasks: [{
+				id: "5465ECC6882935D4"
+				item: "pamhc2foodcore:potitem"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -29.5d
+		}
+		{
+			id: "1B618900B2DDE756"
+			tasks: [{
+				id: "244A653CC6A39ADB"
+				item: "pamhc2foodcore:grinderitem"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -29.5d
+		}
+		{
+			id: "4462BFE5EFC08BE7"
+			tasks: [{
+				id: "52DC9673C95EB3A7"
+				item: "pamhc2foodcore:juiceritem"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -28.5d
+		}
+		{
+			id: "4A15A1B4277F1657"
+			tasks: [{
+				id: "598E10C559E4C302"
+				item: "pamhc2foodcore:bakewareitem"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -28.5d
+		}
+		{
+			id: "25C6691D23D11DD3"
+			tasks: [{
+				id: "3825ADE90535A9DD"
+				item: "pamhc2foodcore:cuttingboarditem"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -28.0d
+		}
+		{
+			id: "147C9A09451B3E9E"
+			tasks: [{
+				id: "090B8D86CE4F88A1"
+				item: "pamhc2trees:avocadoitem"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 3.0d
+		}
+		{
+			id: "78A115EB4ACF9DDE"
+			tasks: [{
+				id: "35611EEA0A2AA322"
+				item: "pamhc2trees:candlenutitem"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 0.5d
+		}
+		{
+			id: "38794D7ADC1A9930"
+			tasks: [{
+				id: "346B9111BBA450CA"
+				item: "pamhc2trees:cherryitem"
+				type: "item"
+			}]
+			x: -16.0d
+			y: 3.0d
+		}
+		{
+			id: "0C6AA5C256572C0F"
+			tasks: [{
+				id: "666AD0C7CC6D1656"
+				item: "pamhc2trees:chestnutitem"
+				type: "item"
+			}]
+			x: -16.0d
+			y: 0.5d
+		}
+		{
+			id: "2810A53CE7B066EB"
+			tasks: [{
+				id: "173933989D01CF5B"
+				item: "pamhc2trees:walnutitem"
+				type: "item"
+			}]
+			x: -15.0d
+			y: 0.5d
+		}
+		{
+			id: "5838FBC88F4EC7FE"
+			tasks: [{
+				id: "60767B055E47A796"
+				item: "pamhc2trees:plumitem"
+				type: "item"
+			}]
+			x: -15.0d
+			y: 3.0d
+		}
+		{
+			id: "47C47FEEDC2E4F9C"
+			tasks: [{
+				id: "48DE652662102492"
+				item: "pamhc2trees:pearitem"
+				type: "item"
+			}]
+			x: -14.0d
+			y: 3.0d
+		}
+		{
+			id: "71DE5FB123F21D96"
+			tasks: [{
+				id: "5AA2126F39D388DF"
+				item: "pamhc2trees:peachitem"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 3.0d
+		}
+		{
+			id: "60E6D4B4F4D30EEB"
+			tasks: [{
+				id: "61EC36718D6CB976"
+				item: "pamhc2trees:orangeitem"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 3.0d
+		}
+		{
+			id: "7D0B2FEABDE8E96F"
+			tasks: [{
+				id: "7A58E95904D535DC"
+				item: "pamhc2trees:nutmegitem"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 0.5d
+		}
+		{
+			id: "53FD70AD05A55D35"
+			tasks: [{
+				id: "64DEE5F1888560B7"
+				item: "pamhc2trees:lemonitem"
+				type: "item"
+			}]
+			x: -14.0d
+			y: 0.5d
+		}
+		{
+			id: "2DD28C7603932D73"
+			tasks: [{
+				id: "3E8C4FE0EF9D3E6E"
+				item: "pamhc2trees:gooseberryitem"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 1.5d
+		}
+		{
+			id: "2715ACFEDD2C8936"
+			tasks: [{
+				id: "12187E417C4DA36C"
+				item: "pamhc2trees:hazelnutitem"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 0.5d
+		}
+		{
+			id: "40DF2CCB85791AB3"
+			tasks: [{
+				id: "4FB5ACA453308B05"
+				item: "pamhc2trees:pawpawitem"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 3.0d
+		}
+		{
+			id: "7494EB41B999D3AC"
+			tasks: [{
+				id: "175122B220318356"
+				item: "pamhc2trees:soursopitem"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 3.0d
+		}
+		{
+			id: "75FB6121D4FB9512"
+			tasks: [{
+				id: "17C65ECE0E5CAA0B"
+				item: "pamhc2trees:acornitem"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 0.5d
+		}
+		{
+			id: "56B06D84540E83AF"
+			tasks: [{
+				id: "5CA9ED4C8DDE68FF"
+				item: "pamhc2trees:almonditem"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 0.5d
+		}
+		{
+			id: "7B9DF2815E5D84FA"
+			tasks: [{
+				id: "3CB0F4910DD403F6"
+				item: "pamhc2trees:apricotitem"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 3.0d
+		}
+		{
+			id: "12910AA0997F060F"
+			tasks: [{
+				id: "76F76F6086A9D04E"
+				item: "pamhc2trees:bananaitem"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.0d
+		}
+		{
+			id: "60A7A908DC39B671"
+			tasks: [{
+				id: "648BB247AE87735B"
+				item: "pamhc2trees:cashewitem"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 3.0d
+		}
+		{
+			id: "5E676F9ECE6F4D7F"
+			tasks: [{
+				id: "2744CF0CBCE5D804"
+				item: "pamhc2trees:limeitem"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 0.5d
+		}
+		{
+			id: "4B53B37A7E59A643"
+			tasks: [{
+				id: "450B41EA9CBF8CFF"
+				item: "pamhc2trees:grapefruititem"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 5.0d
+		}
+		{
+			id: "2483650C53633347"
+			tasks: [{
+				id: "0272EB46F597BEC1"
+				item: "pamhc2trees:figitem"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 5.0d
+		}
+		{
+			id: "6D05920D92713121"
+			tasks: [{
+				id: "55AB1C07C50D4DEE"
+				item: "pamhc2trees:durianitem"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.5d
+		}
+		{
+			id: "7BBD1F0FC7D49EEC"
+			tasks: [{
+				id: "7E57D29A2F7C1F4B"
+				item: "pamhc2trees:dragonfruititem"
+				type: "item"
+			}]
+			x: -14.0d
+			y: 5.0d
+		}
+		{
+			id: "50FFB07DF17BFA33"
+			tasks: [{
+				id: "1EED003648647588"
+				item: "pamhc2trees:dateitem"
+				type: "item"
+			}]
+			x: -15.0d
+			y: 5.0d
+		}
+		{
+			id: "56DA1AAFD99B0DAC"
+			tasks: [{
+				id: "290FA1F66E77C382"
+				item: "pamhc2trees:coconutitem"
+				type: "item"
+			}]
+			x: -16.0d
+			y: 5.0d
+		}
+		{
+			id: "4175A68B4438FFB9"
+			tasks: [{
+				id: "20E3842B5CCAF5E2"
+				item: "pamhc2trees:cinnamonitem"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 5.0d
+		}
+		{
+			id: "62AC008FFAB296D5"
+			tasks: [{
+				id: "57F822088C0C641B"
+				item: "pamhc2trees:mangoitem"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 5.0d
+		}
+		{
+			id: "02B409BDE054EF3D"
+			tasks: [{
+				id: "48BB8BEE1E375DB8"
+				item: "pamhc2trees:oliveitem"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 5.0d
+		}
+		{
+			id: "087087577EBF2088"
+			tasks: [{
+				id: "24176B669A201AAE"
+				item: "pamhc2trees:papayaitem"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 5.0d
+		}
+		{
+			id: "749021B292EEFFC9"
+			tasks: [{
+				id: "2257775358097370"
+				item: "pamhc2trees:pecanitem"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.5d
+		}
+		{
+			id: "2F03D6FABCE49A98"
+			tasks: [{
+				id: "214DCD813D75B65F"
+				item: "pamhc2trees:peppercornitem"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			id: "085021FE68764D8F"
+			tasks: [{
+				id: "2B51B748C8C2825D"
+				item: "pamhc2trees:persimmonitem"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 5.0d
+		}
+		{
+			id: "7434C1058BB44B10"
+			tasks: [{
+				id: "41181842D68F898E"
+				item: "pamhc2trees:pistachioitem"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			id: "5E6969A8EB633DAD"
+			tasks: [{
+				id: "38D5A670FECFB2AF"
+				item: "pamhc2trees:pomegranateitem"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			id: "599B657E61C2E04C"
+			tasks: [{
+				id: "2B585B0E6F160AC6"
+				item: "pamhc2trees:starfruititem"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 4.0d
+		}
+		{
+			id: "7455D0419BD01103"
+			tasks: [{
+				id: "2A513A6ADC8FB99A"
+				item: "pamhc2trees:vanillabeanitem"
+				type: "item"
+			}]
+			x: -16.0d
+			y: 4.0d
+		}
+		{
+			id: "425399EADEF2D6C4"
+			tasks: [{
+				id: "0129EF743FD98B58"
+				item: "pamhc2trees:breadfruititem"
+				type: "item"
+			}]
+			x: -15.0d
+			y: 4.0d
+		}
+		{
+			id: "321272BBF3C3B472"
+			tasks: [{
+				id: "052F5EB4F66632A5"
+				item: "pamhc2trees:guavaitem"
+				type: "item"
+			}]
+			x: -14.0d
+			y: 4.0d
+		}
+		{
+			id: "418143C68808A2C1"
+			tasks: [{
+				id: "1CFF1684A1022041"
+				item: "pamhc2trees:jackfruititem"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 4.0d
+		}
+		{
+			id: "7DD0A3BB442DA201"
+			tasks: [{
+				id: "1C27FF7183E984C3"
+				item: "pamhc2trees:lycheeitem"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 4.0d
+		}
+		{
+			id: "6D3E07633A1F1704"
+			tasks: [{
+				id: "47618FB9530D96B0"
+				item: "pamhc2trees:passionfruititem"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 4.0d
+		}
+		{
+			id: "40621B1D3FEDD6DF"
+			tasks: [{
+				id: "31ABC3464F6DD94F"
+				item: "pamhc2trees:rambutanitem"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 4.0d
+		}
+		{
+			id: "6962E80C810981F0"
+			tasks: [{
+				id: "2A4E1FAE2559D287"
+				item: "pamhc2trees:tamarinditem"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 4.0d
+		}
+		{
+			id: "25F397F2EA7FC552"
+			tasks: [{
+				id: "481EDA1AF4642993"
+				item: "pamhc2trees:maplesyrupitem"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			id: "293C41BC33F305B3"
+			tasks: [{
+				id: "2EAC76761194C787"
+				item: "pamhc2trees:pinenutitem"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			id: "070BC344C903476E"
+			tasks: [{
+				id: "47473A5A23CE6FB2"
+				item: "pamhc2trees:roastedchestnutitem"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 6.5d
+		}
+		{
+			id: "72152442F0AA10BF"
+			tasks: [{
+				id: "34C5601FEAFDAA1D"
+				item: "pamhc2trees:roastedhazelnutitem"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 6.5d
+		}
+		{
+			id: "61DE605ED6202817"
+			tasks: [{
+				id: "03077075E98A994B"
+				item: "pamhc2trees:roastedwalnutitem"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 6.5d
+		}
+		{
+			id: "414180D18B3B352F"
+			tasks: [{
+				id: "3A945DAA30D2D152"
+				item: "pamhc2trees:roastedalmonditem"
+				type: "item"
+			}]
+			x: -14.0d
+			y: 6.5d
+		}
+		{
+			id: "723A581FB94667DF"
+			tasks: [{
+				id: "65000779684168E4"
+				item: "pamhc2trees:roastedcashewitem"
+				type: "item"
+			}]
+			x: -15.0d
+			y: 6.5d
+		}
+		{
+			id: "10DCDD847E11885E"
+			tasks: [{
+				id: "2000CED21B11EB55"
+				item: "pamhc2trees:roastedpecanitem"
+				type: "item"
+			}]
+			x: -16.0d
+			y: 6.5d
+		}
+		{
+			id: "38D89744DF390901"
+			tasks: [{
+				id: "18673185AB915C39"
+				item: "pamhc2trees:roastedpistachioitem"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 6.5d
+		}
+		{
+			id: "5D6EC7048B84B027"
+			tasks: [{
+				id: "0646ED3B76F9514C"
+				item: "pamhc2trees:roastedpinenutitem"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 6.5d
+		}
+		{
+			id: "7AAC46310DD1B460"
+			tasks: [{
+				id: "1D9ADDA5F4C84692"
+				item: "pamhc2trees:roastedacornitem"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 6.5d
+		}
+		{
+			description: [
+				"Rather than being found as seeds, these fruits are found hanging from trees throughout the world."
+				""
+				"They can be farmed by first finding one and combining it with a regular sapling to get a sapling of the corresponding tree."
+			]
+			id: "6D324EB106E958D1"
+			size: 3.0d
+			tasks: [{
+				id: "4A73F6083AF76F41"
+				title: "Pam's Trees"
+				type: "checkmark"
+			}]
+			x: -11.0d
+			y: -4.0d
+		}
+		{
+			id: "5D9472308D22FC43"
+			tasks: [{
+				id: "50A977ED30DAEBE7"
+				item: "pamhc2foodextended:orangejellyitem"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 8.0d
+		}
+		{
+			id: "61CC1748A56F23AE"
+			tasks: [{
+				id: "1A65A04F99E4EF19"
+				item: "pamhc2foodextended:orangeyogurtitem"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 9.0d
+		}
+		{
+			id: "55910FB48AE20E22"
+			tasks: [{
+				id: "36E558F85D84A4D5"
+				item: "pamhc2foodextended:orangejuiceitem"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 10.0d
+		}
+		{
+			id: "2136169C2B8B54D3"
+			tasks: [{
+				id: "7A97F473E8029708"
+				item: "pamhc2foodextended:orangepieitem"
+				type: "item"
+			}]
+			x: -16.0d
+			y: 10.0d
+		}
+		{
+			id: "5F3D8558E0BBA7DE"
+			tasks: [{
+				id: "4EA61D47521EC3AA"
+				item: "pamhc2foodextended:orangesmoothieitem"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 11.0d
+		}
+		{
+			id: "5A1B52FA50902C5E"
+			tasks: [{
+				id: "13C6FADDB0671A7A"
+				item: "pamhc2foodextended:orangejellytoastitem"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 12.0d
+		}
+		{
+			id: "466ED8E530E9EAD3"
+			tasks: [{
+				id: "1B7482B4C5A9E1AC"
+				item: "pamhc2foodextended:orangejellysandwichitem"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 13.0d
+		}
+		{
+			description: ["Fruits obtained from trees, as well as vanilla fruits, can all be turned into these snacks."]
+			id: "7FB4158AB8D84F3F"
+			size: 2.0d
+			tasks: [{
+				id: "67CEDEE343AF3D16"
+				title: "Processed Fruits"
+				type: "checkmark"
+			}]
+			x: -20.5d
+			y: 10.5d
+		}
+		{
+			id: "49E16CAECB5FA312"
+			tasks: [{
+				id: "31368B2B3D61682F"
+				item: "pamhc2crops:agaveitem"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			id: "08E08A44B7FC0A55"
+			tasks: [{
+				id: "32EB3BF324F082F5"
+				item: "pamhc2crops:amaranthitem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.5d
+		}
+		{
+			id: "7913E134E7897F49"
+			tasks: [{
+				id: "111610F6239BA193"
+				item: "pamhc2crops:arrowrootitem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.5d
+		}
+		{
+			id: "64A86D1EDC4CB870"
+			tasks: [{
+				id: "034AB9D7D70076DF"
+				item: "pamhc2crops:artichokeitem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.5d
+		}
+		{
+			id: "02E5E01E8CEAB022"
+			tasks: [{
+				id: "7B7F10AAC69187E6"
+				item: "pamhc2crops:asparagusitem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 0.5d
+		}
+		{
+			id: "378B5CDE36D239DF"
+			tasks: [{
+				id: "388C5A89EA860AF3"
+				item: "pamhc2crops:barleyitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.5d
+		}
+		{
+			id: "1B7DBAE7932C9E75"
+			tasks: [{
+				id: "6E7B5300D519F191"
+				item: "pamhc2crops:beanitem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 0.5d
+		}
+		{
+			id: "1743095CE84C4E3D"
+			tasks: [{
+				id: "174B87D4B632D177"
+				item: "pamhc2crops:bellpepperitem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 0.5d
+		}
+		{
+			id: "1E9D29354E76CE17"
+			tasks: [{
+				id: "0E04F69A1D45E81C"
+				item: "pamhc2crops:blackberryitem"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 0.5d
+		}
+		{
+			id: "769F2CFC47EF4D9E"
+			tasks: [{
+				id: "0799BC8A1A3C5F82"
+				item: "pamhc2crops:blueberryitem"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			id: "72CEBB698619BB33"
+			tasks: [{
+				id: "5BA916BB27E95DEE"
+				item: "pamhc2crops:broccoliitem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 1.5d
+		}
+		{
+			id: "21D11CFBC5CC8400"
+			tasks: [{
+				id: "38E380DA713C8FC8"
+				item: "pamhc2crops:brusselsproutitem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			id: "1E630EBEA3AFD03A"
+			tasks: [{
+				id: "230B2D0EC0023B25"
+				item: "pamhc2crops:cabbageitem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 1.5d
+		}
+		{
+			id: "2F7A6E6E059DBFA5"
+			tasks: [{
+				id: "5FC69994DAFDE354"
+				item: "pamhc2crops:cactusfruititem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 1.5d
+		}
+		{
+			id: "48CE13BE932B6A5D"
+			tasks: [{
+				id: "5F0F2083073F1372"
+				item: "pamhc2crops:candleberryitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 1.5d
+		}
+		{
+			id: "63F16AF8CBBAA9D2"
+			tasks: [{
+				id: "7523B3EA607D7ABE"
+				item: "pamhc2crops:cantaloupeitem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 1.5d
+		}
+		{
+			id: "79095B35800F11EC"
+			tasks: [{
+				id: "559B4E07A9989267"
+				item: "pamhc2crops:cassavaitem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 1.5d
+		}
+		{
+			id: "29638F563F6FA350"
+			tasks: [{
+				id: "169E383BD1C2E3C5"
+				item: "pamhc2crops:caulifloweritem"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 1.5d
+		}
+		{
+			id: "60726C92DE6EEB99"
+			tasks: [{
+				id: "05F4809C8E30A432"
+				item: "pamhc2crops:celeryitem"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			id: "3EA6A62D365C4F14"
+			tasks: [{
+				id: "6BBCFCA2432B19CB"
+				item: "pamhc2crops:chickpeaitem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 2.5d
+		}
+		{
+			id: "7F17E35E1219AC92"
+			tasks: [{
+				id: "74596BE54C4342AD"
+				item: "pamhc2crops:chilipepperitem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.5d
+		}
+		{
+			id: "238A972F7B608809"
+			tasks: [{
+				id: "4A7EC7655BE31656"
+				item: "pamhc2crops:coffeebeanitem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 2.5d
+		}
+		{
+			id: "7611F3D1E254BAD3"
+			tasks: [{
+				id: "4D65E4D780BFB591"
+				item: "pamhc2crops:cornitem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 2.5d
+		}
+		{
+			id: "397716B9C5F8B53A"
+			tasks: [{
+				id: "77F35E7C0A0C0E6F"
+				item: "pamhc2crops:cottonitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 2.5d
+		}
+		{
+			id: "4FE56B2BCD4D4FB0"
+			tasks: [{
+				id: "7566091CEBE94999"
+				item: "pamhc2crops:cranberryitem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 2.5d
+		}
+		{
+			id: "3E57553BBC5A4533"
+			tasks: [{
+				id: "728C06CC857D6D38"
+				item: "pamhc2crops:cucumberitem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 2.5d
+		}
+		{
+			id: "48B1D354E407DFCE"
+			tasks: [{
+				id: "52839BA514D0537B"
+				item: "pamhc2crops:eggplantitem"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 2.5d
+		}
+		{
+			id: "1E5C7DAFFE7786E6"
+			tasks: [{
+				id: "646D6BA8A8DB0F10"
+				item: "pamhc2crops:elderberryitem"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			id: "2F59E92E4598C905"
+			tasks: [{
+				id: "681329DDB8746CD5"
+				item: "pamhc2crops:flaxitem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			id: "309FFFCC3B8DD523"
+			tasks: [{
+				id: "5B61ACF41C911CE4"
+				item: "pamhc2crops:garlicitem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 3.5d
+		}
+		{
+			id: "4D93BF89986AC01F"
+			tasks: [{
+				id: "1E52FBB7D26B0701"
+				item: "pamhc2crops:gingeritem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 3.5d
+		}
+		{
+			id: "3CE338D3649DE21F"
+			tasks: [{
+				id: "44F2C21F10188109"
+				item: "pamhc2crops:grapeitem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 3.5d
+		}
+		{
+			id: "22FB7D433AD6F9EB"
+			tasks: [{
+				id: "60EE937FFB53D43A"
+				item: "pamhc2crops:greengrapeitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 3.5d
+		}
+		{
+			id: "760C369561D4F10F"
+			tasks: [{
+				id: "300E7D9543601393"
+				item: "pamhc2crops:huckleberryitem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 3.5d
+		}
+		{
+			id: "37D1B5E453FBD4BC"
+			tasks: [{
+				id: "2FE07306D080BF74"
+				item: "pamhc2crops:jicamaitem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 3.5d
+		}
+		{
+			id: "7CC69CA673E074AC"
+			tasks: [{
+				id: "59EA6321D889953E"
+				item: "pamhc2crops:juniperberryitem"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 3.5d
+		}
+		{
+			id: "65C927CDD2F30449"
+			tasks: [{
+				id: "074667347956CACA"
+				item: "pamhc2crops:juteitem"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			id: "65C9B67D7BC69821"
+			tasks: [{
+				id: "401494B2D29DC2AE"
+				item: "pamhc2crops:kaleitem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 4.5d
+		}
+		{
+			id: "72F02F4E5CB56E89"
+			tasks: [{
+				id: "6ACC293B6B2F1D9A"
+				item: "pamhc2crops:kenafitem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			id: "6963DB95339913EB"
+			tasks: [{
+				id: "06C6B51A8B3544D1"
+				item: "pamhc2crops:kiwiitem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 4.5d
+		}
+		{
+			id: "458734128144DB56"
+			tasks: [{
+				id: "389AB3253BBE232F"
+				item: "pamhc2crops:kohlrabiitem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 4.5d
+		}
+		{
+			id: "71EA00B625201754"
+			tasks: [{
+				id: "1D03778A9D08312E"
+				item: "pamhc2crops:leekitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 4.5d
+		}
+		{
+			id: "199198B2B79F5CE8"
+			tasks: [{
+				id: "69F8B368F9735BA6"
+				item: "pamhc2crops:lentilitem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 4.5d
+		}
+		{
+			id: "72555DDA57349A60"
+			tasks: [{
+				id: "297F382BEFE12ABD"
+				item: "pamhc2crops:lettuceitem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 4.5d
+		}
+		{
+			id: "2213A01955CBE37F"
+			tasks: [{
+				id: "1DCB8A3F6F210005"
+				item: "pamhc2crops:milletitem"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 4.5d
+		}
+		{
+			id: "4EF12195E4D10389"
+			tasks: [{
+				id: "3997E77DE17AADED"
+				item: "pamhc2crops:mulberryitem"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.5d
+		}
+		{
+			id: "5ED04F8610347E59"
+			tasks: [{
+				id: "6F25635936F952B9"
+				item: "pamhc2crops:mustardseedsitem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 5.5d
+		}
+		{
+			id: "0DED6E9A0295DE54"
+			tasks: [{
+				id: "2A0D24FBD283D60A"
+				item: "pamhc2crops:oatsitem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 5.5d
+		}
+		{
+			id: "37FEA1C98E3C8557"
+			tasks: [{
+				id: "29D4772C26D30E1A"
+				item: "pamhc2crops:okraitem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 5.5d
+		}
+		{
+			id: "6FA48F410DE7F1D2"
+			tasks: [{
+				id: "114B32C3EB2E2561"
+				item: "pamhc2crops:onionitem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 5.5d
+		}
+		{
+			id: "59CC855A6DF41E0A"
+			tasks: [{
+				id: "436A828BFD7E0067"
+				item: "pamhc2crops:parsnipitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 5.5d
+		}
+		{
+			id: "114399498C73A2F8"
+			tasks: [{
+				id: "25556965A801868A"
+				item: "pamhc2crops:peanutitem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 5.5d
+		}
+		{
+			id: "2566131CB55F930B"
+			tasks: [{
+				id: "7B250557E038CBFD"
+				item: "pamhc2crops:peasitem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 5.5d
+		}
+		{
+			id: "6B22149906A4CB21"
+			tasks: [{
+				id: "78609E9FA7B65254"
+				item: "pamhc2crops:pineappleitem"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 5.5d
+		}
+		{
+			id: "605C7F64872E9428"
+			tasks: [{
+				id: "1DB9E804F5AB312D"
+				item: "pamhc2crops:quinoaitem"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 6.5d
+		}
+		{
+			id: "1134E78796D53FEC"
+			tasks: [{
+				id: "20B112731E07545D"
+				item: "pamhc2crops:radishitem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 6.5d
+		}
+		{
+			id: "65DA09BE295EE564"
+			tasks: [{
+				id: "085D8F12CC608602"
+				item: "pamhc2crops:raspberryitem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 6.5d
+		}
+		{
+			id: "4CE2259C7EA7A9B7"
+			tasks: [{
+				id: "4685672DB75FDD0F"
+				item: "pamhc2crops:rhubarbitem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 6.5d
+		}
+		{
+			id: "405A31701318F9D9"
+			tasks: [{
+				id: "4A2565CFA930E6D4"
+				item: "pamhc2crops:riceitem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 6.5d
+		}
+		{
+			id: "489806D7B9B68E12"
+			tasks: [{
+				id: "64CEB5972C20ED71"
+				item: "pamhc2crops:rutabagaitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 6.5d
+		}
+		{
+			id: "7841FE297E7394ED"
+			tasks: [{
+				id: "2C7556D62AF10A2B"
+				item: "pamhc2crops:ryeitem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 6.5d
+		}
+		{
+			id: "3A7AD1D61FD677E9"
+			tasks: [{
+				id: "0AB11B36EA9EA878"
+				item: "pamhc2crops:scallionitem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 6.5d
+		}
+		{
+			id: "00A6890B926E88B4"
+			tasks: [{
+				id: "332EC7883B689B9F"
+				item: "pamhc2crops:sesameseedsitem"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 6.5d
+		}
+		{
+			id: "7D8870E3BE6E6B73"
+			tasks: [{
+				id: "54830A40FF4445FF"
+				item: "pamhc2crops:sisalitem"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 7.5d
+		}
+		{
+			id: "27FA22CFB2DBB9E7"
+			tasks: [{
+				id: "7CA364BE6D441053"
+				item: "pamhc2crops:soybeanitem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 7.5d
+		}
+		{
+			id: "074817648ED31C27"
+			tasks: [{
+				id: "66CD287373C4412A"
+				item: "pamhc2crops:spiceleafitem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 7.5d
+		}
+		{
+			id: "172B01721C67F1F1"
+			tasks: [{
+				id: "3F8675242EB0B0DF"
+				item: "pamhc2crops:spinachitem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 7.5d
+		}
+		{
+			id: "0DAFA4D7C02013B8"
+			tasks: [{
+				id: "433F7FB590E9694B"
+				item: "pamhc2crops:strawberryitem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 7.5d
+		}
+		{
+			id: "3D9768DEE42D884E"
+			tasks: [{
+				id: "168AF6EFD1B84DFA"
+				item: "pamhc2crops:sweetpotatoitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 7.5d
+		}
+		{
+			id: "115059333692638F"
+			tasks: [{
+				id: "1FA1B66C88EB5D88"
+				item: "pamhc2crops:taroitem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 7.5d
+		}
+		{
+			id: "0E1C3AF903C7A4FE"
+			tasks: [{
+				id: "223542272D8981DA"
+				item: "pamhc2crops:tealeafitem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 7.5d
+		}
+		{
+			id: "2CD65460E1AFA50A"
+			tasks: [{
+				id: "0F62BD443B20DCD3"
+				item: "pamhc2crops:tomatilloitem"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 7.5d
+		}
+		{
+			id: "0E2DC9889F50ECBF"
+			tasks: [{
+				id: "7FA722F7908B9692"
+				item: "pamhc2crops:tomatoitem"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 8.5d
+		}
+		{
+			id: "69ED2A33EA7C13B6"
+			tasks: [{
+				id: "129101B6EB206FAD"
+				item: "pamhc2crops:turnipitem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 8.5d
+		}
+		{
+			id: "6AA005B5214B4B9D"
+			tasks: [{
+				id: "24D0281A39E06143"
+				item: "pamhc2crops:waterchestnutitem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 8.5d
+		}
+		{
+			id: "7899EB72DF5BC58F"
+			tasks: [{
+				id: "283195D9CB5E294B"
+				item: "pamhc2crops:whitemushroomitem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 8.5d
+		}
+		{
+			id: "0E1F8F3426BD3C8A"
+			tasks: [{
+				id: "3468B25FE9A3D706"
+				item: "pamhc2crops:wintersquashitem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 8.5d
+		}
+		{
+			id: "547B50338116F63E"
+			tasks: [{
+				id: "22463394D4156175"
+				item: "pamhc2crops:zucchiniitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 8.5d
+		}
+		{
+			id: "6DF5D6EDC2B942C9"
+			tasks: [{
+				id: "569DC19D711BCE49"
+				item: "pamhc2crops:alfalfaitem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 8.5d
+		}
+		{
+			id: "3AB2B318C3B50E89"
+			tasks: [{
+				id: "1DD87255F66952D1"
+				item: "pamhc2crops:aloeitem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 8.5d
+		}
+		{
+			id: "60A8502FF0DD629C"
+			tasks: [{
+				id: "42DB780BE8D711CE"
+				item: "pamhc2crops:barrelcactusitem"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 8.5d
+		}
+		{
+			id: "18D2D1E09A304565"
+			tasks: [{
+				id: "19692F85D33A708D"
+				item: "pamhc2crops:canolaitem"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 9.5d
+		}
+		{
+			id: "239321BED8467D74"
+			tasks: [{
+				id: "5B1D6F57E24F5F88"
+				item: "pamhc2crops:cattailitem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 9.5d
+		}
+		{
+			id: "484C77EF12E03F55"
+			tasks: [{
+				id: "71E5B68FF3B702C6"
+				item: "pamhc2crops:chiaitem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 9.5d
+		}
+		{
+			id: "198091C8D4014EBE"
+			tasks: [{
+				id: "52E90AE22C6C575C"
+				item: "pamhc2crops:cloudberryitem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 9.5d
+		}
+		{
+			id: "600DC7F0EBA65D18"
+			tasks: [{
+				id: "2369ED593FEDBC8A"
+				item: "pamhc2crops:lotusitem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 9.5d
+		}
+		{
+			id: "5BEFF1A7B7934C3D"
+			tasks: [{
+				id: "787FC280E4CF1A6F"
+				item: "pamhc2crops:nettlesitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 9.5d
+		}
+		{
+			id: "3C2456A0F783A67D"
+			tasks: [{
+				id: "3C10BC4E0B263DF2"
+				item: "pamhc2crops:nopalesitem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 9.5d
+		}
+		{
+			id: "0D8F39731E978B07"
+			tasks: [{
+				id: "1C5083F7460AEB54"
+				item: "pamhc2crops:sorghumitem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 9.5d
+		}
+		{
+			id: "1E3A20C1474B48F0"
+			tasks: [{
+				id: "0019892D965DE193"
+				item: "pamhc2crops:truffleitem"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 9.5d
+		}
+		{
+			id: "3182100626464A43"
+			tasks: [{
+				id: "4756AF87643F7735"
+				item: "pamhc2crops:wolfberryitem"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 10.5d
+		}
+		{
+			id: "74BCA1C9AD7C3A44"
+			tasks: [{
+				id: "4423A233D01D0E8B"
+				item: "pamhc2crops:yuccaitem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 10.5d
+		}
+		{
+			id: "70271E47ED2B5D96"
+			tasks: [{
+				id: "16BE7FA0678A7258"
+				item: "pamhc2crops:bokchoyitem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 10.5d
+		}
+		{
+			id: "48E21BEE38DF2CC7"
+			tasks: [{
+				id: "284A22A0F754D373"
+				item: "pamhc2crops:calabashitem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 10.5d
+		}
+		{
+			id: "01029921DC15A25A"
+			tasks: [{
+				id: "7C5D1025DAA18186"
+				item: "pamhc2crops:guaranaitem"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 10.5d
+		}
+		{
+			id: "2821560823A9351F"
+			tasks: [{
+				id: "036EF38EEA2D2377"
+				item: "pamhc2crops:papyrusitem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 10.5d
+		}
+		{
+			id: "003CE5AAA5392B4B"
+			tasks: [{
+				id: "346BB9710879B246"
+				item: "pamhc2crops:sunchokeitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 10.5d
+		}
+		{
+			description: [
+				"Crops are obtained by breaking Gardens found throughout the world."
+				"They can be farmed by turning the crop into its seed form in the crafting grid"
+			]
+			id: "4900A131E59E1941"
+			size: 3.0d
+			tasks: [{
+				id: "56043EB10259282D"
+				title: "Pam's Crops"
+				type: "checkmark"
+			}]
+			x: 11.5d
+			y: -4.0d
+		}
+		{
+			id: "5DCECBB4A59C6392"
+			tasks: [{
+				id: "26EEA4B20CC902BB"
+				item: "pamhc2crops:bakedarrowrootitem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 14.0d
+		}
+		{
+			id: "6B5577E5EA86A3A5"
+			tasks: [{
+				id: "6EF3F3BF95616467"
+				item: "pamhc2crops:bakedcassavaitem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 12.0d
+		}
+		{
+			id: "6F2791ED7A79BAED"
+			tasks: [{
+				id: "28216B5C715F7865"
+				item: "pamhc2crops:roastedgarlicitem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 12.0d
+		}
+		{
+			id: "06668816EEB42C2B"
+			tasks: [{
+				id: "417B8C38E0EEC3AF"
+				item: "pamhc2crops:bakedjicamaitem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 12.0d
+		}
+		{
+			id: "0E2E523D8FD04C67"
+			tasks: [{
+				id: "2234D6504281977B"
+				item: "pamhc2crops:roastedleekitem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 12.0d
+		}
+		{
+			id: "23ECFC09E2E0F854"
+			tasks: [{
+				id: "0F6D11223E4FAFF5"
+				item: "pamhc2crops:roastedkohlrabiitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 12.0d
+		}
+		{
+			id: "2B45D57BED00B586"
+			tasks: [{
+				id: "6A965AC2CAF4BEF1"
+				item: "pamhc2crops:roastedonionitem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 12.0d
+		}
+		{
+			id: "2915B0A0CD0AC6C4"
+			tasks: [{
+				id: "5C120EA78BCDEB17"
+				item: "pamhc2crops:bakedparsnipitem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 12.0d
+		}
+		{
+			id: "4A8304EB10F469CD"
+			tasks: [{
+				id: "5C2BE3E6342C0D71"
+				item: "pamhc2crops:roastedpeanutitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 14.0d
+		}
+		{
+			id: "6F17F6A66FCC8253"
+			tasks: [{
+				id: "7BEF9EAA98B85821"
+				item: "pamhc2crops:roastedradishitem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 14.0d
+		}
+		{
+			id: "5FB00BBA518BF63C"
+			tasks: [{
+				id: "020C3F51E5748ABC"
+				item: "pamhc2crops:roastedrhubarbitem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 13.0d
+		}
+		{
+			id: "5B17C59B9304470A"
+			tasks: [{
+				id: "5136879F6E4ECE6C"
+				item: "pamhc2crops:bakedrutabagaitem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 13.0d
+		}
+		{
+			id: "74022881E64234CD"
+			tasks: [{
+				id: "7B8AB7F52D53022C"
+				item: "pamhc2crops:roastedscallionitem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 13.0d
+		}
+		{
+			id: "3966760636B2A81E"
+			tasks: [{
+				id: "18CA7A4EEA3DEBE1"
+				item: "pamhc2crops:bakedsweetpotatoitem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 13.0d
+		}
+		{
+			id: "48D7D1366A4D9009"
+			tasks: [{
+				id: "6834B40BFCE6BBC1"
+				item: "pamhc2crops:bakedtaroitem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 13.0d
+		}
+		{
+			id: "28A78422FABF2FED"
+			tasks: [{
+				id: "17C5FFB73BB9DA00"
+				item: "pamhc2crops:bakedturnipitem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 13.0d
+		}
+		{
+			id: "13E8477BFA9089D3"
+			tasks: [{
+				id: "5E55A0DD6F13D8E9"
+				item: "pamhc2crops:bakedwaterchestnutitem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 13.0d
+		}
+		{
+			id: "7F939AABDA64B538"
+			tasks: [{
+				id: "40C9AEC91FE3C95E"
+				item: "pamhc2crops:bakedsunchokeitem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 14.0d
+		}
+		{
+			id: "7740F87114A662A2"
+			tasks: [{
+				id: "2307C270B4A6E906"
+				item: "pamhc2crops:roastedmushroomitem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 14.0d
+		}
+		{
+			description: ["A handful of crops can be directly smelted in a Furnace to yield Baked or Roasted variants."]
+			id: "4E471F04989B11FC"
+			size: 2.0d
+			tasks: [{
+				id: "5FDAF0BA09E54B42"
+				title: "Baked Crops"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: 13.0d
+		}
+		{
+			id: "5E819734D761B675"
+			tasks: [{
+				id: "024D920ABD22C92E"
+				item: "pamhc2crops:hotteaitem"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 17.5d
+		}
+		{
+			id: "4A865ABED865CEF1"
+			tasks: [{
+				id: "4BB9AE37FBB36471"
+				item: "pamhc2crops:hotcoffeeitem"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 17.5d
+		}
+		{
+			id: "38255DABFC66F0D8"
+			tasks: [{
+				id: "72DB2BB839FFEF53"
+				item: "pamhc2crops:hotnettleteaitem"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 17.5d
+		}
+		{
+			id: "19CD551764FCBF0C"
+			tasks: [{
+				id: "651DDD3386FD9960"
+				item: "pamhc2foodextended:hotsauceitem"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 15.5d
+		}
+		{
+			id: "77694268B9625216"
+			tasks: [{
+				id: "041CA42EDCE3D63E"
+				item: "pamhc2foodextended:relishitem"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 15.5d
+		}
+		{
+			id: "5B0EA38D4EE37501"
+			tasks: [{
+				id: "4B38BA3DB990035C"
+				item: "pamhc2foodextended:ketchupitem"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 15.5d
+		}
+		{
+			id: "0CA927852DAD448B"
+			tasks: [{
+				id: "5C972383A16D315A"
+				item: "pamhc2foodextended:mustarditem"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 15.5d
+		}
+		{
+			id: "6C25C0160F72D349"
+			tasks: [{
+				id: "1AA6FF9019789AB5"
+				item: "pamhc2foodextended:sesameoilitem"
+				type: "item"
+			}]
+			x: 14.0d
+			y: 15.5d
+		}
+		{
+			id: "20BA6B6F0872B495"
+			tasks: [{
+				id: "00963CD5F964A47D"
+				item: "pamhc2foodextended:soysauceitem"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 15.5d
+		}
+		{
+			id: "1A9938BB42AC5ADB"
+			tasks: [{
+				id: "0990510D2EB5BCCE"
+				item: "pamhc2foodextended:soymilkitem"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 17.5d
+		}
+		{
+			id: "7E2145C4C7E9B5A1"
+			tasks: [{
+				id: "4704E1E7C2337B43"
+				item: "pamhc2foodextended:silkentofuitem"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 17.5d
+		}
+		{
+			id: "1C1C7C2DCF761BAE"
+			tasks: [{
+				id: "5CA801872D429650"
+				item: "pamhc2foodextended:firmtofuitem"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 17.5d
+		}
+		{
+			id: "40FB573E47E2323C"
+			tasks: [{
+				id: "22D53E30101E4AEF"
+				item: "pamhc2foodextended:blackpepperitem"
+				type: "item"
+			}]
+			x: 14.0d
+			y: 17.5d
+		}
+		{
+			id: "2B0A064CE0F80405"
+			tasks: [{
+				id: "43C2B957BD1F02E7"
+				item: "pamhc2foodextended:saltandpepperitem"
+				type: "item"
+			}]
+			x: 15.0d
+			y: 17.5d
+		}
+		{
+			id: "7053801E3FEE8D0C"
+			tasks: [{
+				id: "2113941A314A6AFF"
+				item: "pamhc2foodextended:mushroomoilitem"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 15.5d
+		}
+		{
+			id: "77DEDE4699430E66"
+			tasks: [{
+				id: "549E363EDA3F72CB"
+				item: "pamhc2foodextended:almondbutteritem"
+				type: "item"
+			}]
+			x: 14.5d
+			y: 16.5d
+		}
+		{
+			id: "2ABB3D6FA258196B"
+			tasks: [{
+				id: "51DCACD755D62D9C"
+				item: "pamhc2foodextended:cashewbutteritem"
+				type: "item"
+			}]
+			x: 15.5d
+			y: 16.5d
+		}
+		{
+			id: "51BB888F4B060AC5"
+			tasks: [{
+				id: "5B986905636200F8"
+				item: "pamhc2foodextended:chestnutbutteritem"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 16.5d
+		}
+		{
+			id: "492A7DECCD6BD975"
+			tasks: [{
+				id: "03D6B922B5A0D898"
+				item: "pamhc2foodextended:hazelnutbutteritem"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 16.5d
+		}
+		{
+			id: "6258348DDDA1205B"
+			tasks: [{
+				id: "1D536C4ECF675931"
+				item: "pamhc2foodextended:peanutbutteritem"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 16.5d
+		}
+		{
+			id: "3D3B0FC2E4D8C022"
+			tasks: [{
+				id: "6812AD1C04E9D08E"
+				item: "pamhc2foodextended:pecanbutteritem"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 16.5d
+		}
+		{
+			id: "5DBA07CCB070B01B"
+			tasks: [{
+				id: "5D1C04CAED722759"
+				item: "pamhc2foodextended:pistachiobutteritem"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 16.5d
+		}
+		{
+			id: "422B1D7A55B10395"
+			tasks: [{
+				id: "179F150DA12446D8"
+				item: "pamhc2foodextended:walnutbutteritem"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 16.5d
+		}
+		{
+			id: "71EB94D67CD89F20"
+			tasks: [{
+				id: "65FD9221B50628FD"
+				item: "pamhc2foodextended:sunflowerseedsbutteritem"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 16.5d
+		}
+		{
+			description: ["Some particular crops have unique foods that they can be turned into, which are useful in various other foods."]
+			id: "4E4C2929D14A3728"
+			size: 2.0d
+			tasks: [{
+				id: "0447E43C4702E528"
+				title: "Secondary Products"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: 16.5d
+		}
+		{
+			id: "244EF8BFA3373C42"
+			tasks: [{
+				count: 64L
+				id: "1BF2B6550893C4FC"
+				item: { Count: 64, id: "pamhc2foodextended:bbqsauceitem" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 15.5d
+		}
+		{
+			id: "659EA30049E0EBD2"
+			tasks: [{
+				id: "7DF325B78C884AFE"
+				item: "pamhc2foodextended:rawtofabbititem"
+				type: "item"
+			}]
+			x: 14.0d
+			y: 19.0d
+		}
+		{
+			id: "41FD70A21D6D917E"
+			tasks: [{
+				id: "3452DE4D529286F3"
+				item: "pamhc2foodextended:rawtofaconitem"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 19.0d
+		}
+		{
+			id: "31FE3E7BF3BB4CED"
+			tasks: [{
+				id: "54962FA2E2B6D3F8"
+				item: "pamhc2foodextended:rawtofeakitem"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 19.0d
+		}
+		{
+			id: "0738891A50FB4883"
+			tasks: [{
+				id: "0C62E6BEC813DC5E"
+				item: "pamhc2foodextended:rawtofickenitem"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 19.0d
+		}
+		{
+			id: "4A13E891E6D4E32C"
+			tasks: [{
+				id: "59888759A09680B5"
+				item: "pamhc2foodextended:rawtofishitem"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 19.0d
+		}
+		{
+			id: "60B25FCC3EE0C205"
+			tasks: [{
+				id: "0411365467ED0BEF"
+				item: "pamhc2foodextended:rawtofuttonitem"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 19.0d
+		}
+		{
+			id: "27637FD8D302EBA6"
+			tasks: [{
+				id: "4A3A6285906DB8B3"
+				item: "pamhc2foodextended:cookedtofabbititem"
+				type: "item"
+			}]
+			x: 14.0d
+			y: 20.0d
+		}
+		{
+			id: "4A41D91A962B9AF2"
+			tasks: [{
+				id: "015B7BE26E110DBF"
+				item: "pamhc2foodextended:cookedtofishitem"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 20.0d
+		}
+		{
+			id: "178BE6A187E54634"
+			tasks: [{
+				id: "7706699D50E41713"
+				item: "pamhc2foodextended:cookedtofuttonitem"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 20.0d
+		}
+		{
+			id: "249E928FED379ADF"
+			tasks: [{
+				id: "73F90585A4E3C68A"
+				item: "pamhc2foodextended:cookedtofickenitem"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 20.0d
+		}
+		{
+			id: "72D1E7F584032D2C"
+			tasks: [{
+				id: "2DC5E350B292E4CA"
+				item: "pamhc2foodextended:cookedtofaconitem"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 20.0d
+		}
+		{
+			id: "31AE017D427B95F4"
+			tasks: [{
+				id: "517377A5C1E178E1"
+				item: "pamhc2foodextended:cookedtofeakitem"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 20.0d
+		}
+		{
+			description: ["Firm Tofu can be converted into various types of meat, which serve as farmable versions of meat obtained from mobs. They can be used in the same recipes as the vanilla versions."]
+			id: "49527A31051763E7"
+			size: 2.0d
+			tasks: [{
+				id: "5549BFC6F8B4C92E"
+				title: "Tofu Meat"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: 19.5d
+		}
+		{
+			description: ["Any tools that are placed on these racks will be exposed to the kitchen"]
+			id: "3ABA0AE70B03682C"
+			tasks: [{
+				id: "17AD2CE9D89A4D83"
+				item: "cookingforblockheads:tool_rack"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -22.5d
+		}
+		{
+			description: ["The Toaster toasts bread. It is interacted with in world, rather than adding GUI related functionality."]
+			id: "52D9E4E8DE60789E"
+			tasks: [{
+				id: "5DF4047D017D0BC4"
+				item: "cookingforblockheads:toaster"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -22.5d
+		}
+		{
+			description: [
+				"The Multiblock Kitchen offered by this mod will make the job of creating complex foods substantially easier."
+				"The tooltip of the items give a brief description of what they do."
+			]
+			id: "2BB88C6D5A135D41"
+			size: 2.0d
+			tasks: [{
+				id: "0F9920341A38B1AA"
+				title: "Cooking for Blockheads"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -20.0d
+		}
+		{
+			description: ["The Milk Jar can hold milk required for any recipes. Trapping a Cow in it can let it passively generate milk."]
+			id: "4F87728F3E85B24C"
+			tasks: [{
+				id: "7CB872EE4BA401B1"
+				item: "cookingforblockheads:milk_jar"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -22.5d
+		}
+		{
+			description: ["Storage container"]
+			id: "18D356FA1D32C170"
+			tasks: [{
+				id: "314C7168360C123D"
+				item: "cookingforblockheads:spice_rack"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -23.5d
+		}
+		{
+			description: ["The Sink provides water for recipes. It does not generate water, the water itself must be provided in some way."]
+			id: "4AE196844DD1B4B7"
+			tasks: [{
+				id: "4F79AE89F8EC916C"
+				item: "cookingforblockheads:sink"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -24.5d
+		}
+		{
+			description: ["Storage container"]
+			id: "3C761267BBDF9D5B"
+			tasks: [{
+				id: "453786E0C3AAD41B"
+				item: "cookingforblockheads:counter"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -23.5d
+		}
+		{
+			description: ["Storage container"]
+			id: "5E7167BC24E72202"
+			tasks: [{
+				id: "20F10D1C8E3CF2BD"
+				item: "cookingforblockheads:fridge"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -23.5d
+		}
+		{
+			description: ["Can be thought of as the main terminal of a kitchen, this block grants crafting abilites to the kitchen."]
+			id: "0CFE3691EB9FDE8D"
+			tasks: [{
+				id: "7104BCEF83559298"
+				item: "cookingforblockheads:cooking_table"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -24.5d
+		}
+		{
+			description: ["Provides furnace recipes for the kitchen"]
+			id: "03C66BF6D45F830C"
+			tasks: [{
+				id: "297CD684BA36F1B0"
+				item: "cookingforblockheads:oven"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -24.5d
+		}
+		{
+			description: ["Storage container"]
+			id: "6A77C05C0A69B737"
+			tasks: [{
+				id: "63BE86EBC12F7177"
+				item: "cookingforblockheads:cabinet"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -23.5d
+		}
+		{
+			description: ["This is an upgrade for the Oven which allows it to smelt items using power rather than furnace fuel."]
+			id: "4B162A073A2938D7"
+			tasks: [{
+				id: "0BCBABB63C83AF15"
+				item: "cookingforblockheads:heating_unit"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -25.5d
+		}
+		{
+			description: ["This upgrades the Fridge to also passively provide snow and ice for recipes."]
+			id: "14E77B367DE6A4BE"
+			tasks: [{
+				id: "150675EA183AB5B6"
+				item: "cookingforblockheads:ice_unit"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -25.5d
+		}
+		{
+			description: ["This upgrade stops recipes from using the last remaining item of a given type, so that storage slots can still be reserved for those items."]
+			id: "1B1893AB2677D0EA"
+			tasks: [{
+				id: "0CDB434EA8144706"
+				item: "cookingforblockheads:preservation_chamber"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -25.5d
+		}
+	]
+	title: "Food"
+}
