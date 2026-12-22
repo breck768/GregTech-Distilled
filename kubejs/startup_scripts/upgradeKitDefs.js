@@ -45,4 +45,19 @@ global.KITS = {
         "{CustomModelData:664025,display:{Lore:['{\"translate\":\"kubejs.upgrades.sharpness\",\"fallback\":\"Sharpening Whetstone\",\"color\":\"aqua\",\"italic\":false}'],Name:'{\"translate\":\"kubejs.upgrades.upgradeKit\",\"fallback\":\"Upgrade Kit\",\"italic\":false}'}}")
         .enchant('minecraft:sharpness', 5)
         .enchant('minecraft:efficiency', 5),
+
+    fortunate_kit_1: () => Item.of(
+        'minecraft:enchanted_book', 
+        "{CustomModelData:664031,display:{Lore:['{\"translate\":\"kubejs.upgrades.fortune\",\"fallback\":\"Fortunate Charm\",\"color\":\"aqua\",\"italic\":false}'],Name:'{\"translate\":\"kubejs.upgrades.upgradeKit\",\"fallback\":\"Upgrade Kit\",\"italic\":false}'}}")
+        .enchant('minecraft:fortune', 1),
+
+    fortunate_kit_2: () => Item.of(
+        'minecraft:enchanted_book', 
+        "{CustomModelData:664032,display:{Lore:['{\"translate\":\"kubejs.upgrades.fortune\",\"fallback\":\"Fortunate Charm\",\"color\":\"aqua\",\"italic\":false}'],Name:'{\"translate\":\"kubejs.upgrades.upgradeKit\",\"fallback\":\"Upgrade Kit\",\"italic\":false}'}}")
+        .enchant('minecraft:fortune', 2),
+
+    fortunate_kit_3: () => Item.of(
+        'minecraft:enchanted_book', 
+        "{CustomModelData:664033,display:{Lore:['{\"translate\":\"kubejs.upgrades.fortune\",\"fallback\":\"Fortunate Charm\",\"color\":\"aqua\",\"italic\":false}'],Name:'{\"translate\":\"kubejs.upgrades.upgradeKit\",\"fallback\":\"Upgrade Kit\",\"italic\":false}'}}")
+        .enchant('minecraft:fortune', 3),
 }

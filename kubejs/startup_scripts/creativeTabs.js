@@ -9,5 +9,8 @@ StartupEvents.modifyCreativeTab('kubejs:tab', event => {
         global.KITS.sharpening_kit_3(),
         global.KITS.sharpening_kit_4(),
         global.KITS.sharpening_kit_5(),
+        global.KITS.fortunate_kit_1(),
+        global.KITS.fortunate_kit_2(),
+        global.KITS.fortunate_kit_3(),
     ])
 })

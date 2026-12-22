@@ -116,4 +116,47 @@ ServerEvents.recipes(event => {
             T: '#forge:tools/screwdrivers'
         }
     )
+    // -- Fortunate Kits -- //
+    event.shaped(
+        global.KITS.fortunate_kit_1(),
+        [
+            'WHW',
+            'DDD',
+            'STS'
+        ], {
+            W: 'minecraft:diamond',
+            D: 'gtceu:double_bronze_plate',
+            S: 'gtceu:wrought_iron_screw',
+            H: '#forge:tools/hammers',
+            T: '#forge:tools/screwdrivers'
+        }
+    ),
+    event.shaped(
+        global.KITS.fortunate_kit_2(),
+        [
+            'WHW',
+            'DDD',
+            'STS'
+        ], {
+            W: 'minecraft:diamond',
+            D: 'gtceu:double_steel_plate',
+            S: 'gtceu:wrought_iron_screw',
+            H: '#forge:tools/hammers',
+            T: '#forge:tools/screwdrivers'
+        }
+    ),
+    event.shaped(
+        global.KITS.fortunate_kit_3(),
+        [
+            'WHW',
+            'DDD',
+            'STS'
+        ], {
+            W: 'minecraft:diamond',
+            D: 'gtceu:double_aluminium_plate',
+            S: 'gtceu:wrought_iron_screw',
+            H: '#forge:tools/hammers',
+            T: '#forge:tools/screwdrivers'
+        }
+    )
 })

@@ -11,6 +11,8 @@
     { "predicate": { "custom_model_data": 664022 }, "model": "kubejs:item/sharpening_kit_2" },
     { "predicate": { "custom_model_data": 664023 }, "model": "kubejs:item/sharpening_kit_3" },
     { "predicate": { "custom_model_data": 664024 }, "model": "kubejs:item/sharpening_kit_4" },
-    { "predicate": { "custom_model_data": 664025 }, "model": "kubejs:item/sharpening_kit_5" }
+    { "predicate": { "custom_model_data": 664031 }, "model": "kubejs:item/fortunate_kit_1" },
+    { "predicate": { "custom_model_data": 664032 }, "model": "kubejs:item/fortunate_kit_2" },
+    { "predicate": { "custom_model_data": 664033 }, "model": "kubejs:item/fortunate_kit_3" }
   ]
 }
