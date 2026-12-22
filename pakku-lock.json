@@ -330,26 +330,25 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "carryon-forge-1.20.1-2.1.2.7.jar",
+                    "file_name": "carryon-forge-1.20.1-2.1.6.jar",
                     "mc_versions": [
                         "1.20.1",
                         "1.20"
                     ],
                     "loaders": [
-                        "forge",
-                        "neoforge"
+                        "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/4882/500/carryon-forge-1.20.1-2.1.2.7.jar",
-                    "id": "4882500",
+                    "url": "https://edge.forgecdn.net/files/10506/432/carryon-forge-1.20.1-2.1.6.jar",
+                    "id": "10506432",
                     "parent_id": "274259",
                     "hashes": {
-                        "sha1": "9999714ca3dd2f2401f0396ca44f3b27c3784c4f",
-                        "md5": "8956b37c2ae11cc5522c8404a262c6b7"
+                        "sha1": "9a2accc1c12fb72e9c295b3a8b9fc32eb7eea19d",
+                        "md5": "b39b1af963e87787d43e88a53334a384"
                     },
                     "required_dependencies": [],
-                    "size": 439457,
-                    "date_published": "2023-11-19T22:32:08.460Z"
+                    "size": 554941,
+                    "date_published": "2026-12-21T18:06:22.330Z"
                 }
             ]
         },
@@ -372,7 +371,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "chunkloaders-1.2.9-forge-mc1.20.1.jar",
+                    "file_name": "chunkloaders-1.3.0-forge-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20.1",
                         "1.20"
@@ -381,19 +380,19 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/6832/591/chunkloaders-1.2.9-forge-mc1.20.1.jar",
-                    "id": "6832591",
+                    "url": "https://edge.forgecdn.net/files/10457/604/chunkloaders-1.3.0-forge-mc1.20.1.jar",
+                    "id": "10457604",
                     "parent_id": "402924",
                     "hashes": {
-                        "sha1": "c93eaf927fc3cc83e951712949ea97cd29a748f0",
-                        "md5": "c5522e61b188ce0637ea042116e39e85"
+                        "sha1": "e291850901a322269d91886ecfebc92166af2eb6",
+                        "md5": "fd6ac09fd2c1c193a93173015f1cc3e4"
                     },
                     "required_dependencies": [
-                        "438332",
-                        "454372"
+                        "454372",
+                        "438332"
                     ],
-                    "size": 155478,
-                    "date_published": "2025-07-31T15:05:41.483Z"
+                    "size": 339852,
+                    "date_published": "2026-12-20T01:05:59.703Z"
                 }
             ]
         },
@@ -412,26 +411,25 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "cloth-config-11.1.136-forge.jar",
+                    "file_name": "cloth-config-11.1.165-forge.jar",
                     "mc_versions": [
                         "1.20.1",
                         "1.20"
                     ],
                     "loaders": [
-                        "forge",
-                        "neoforge"
+                        "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/5729/105/cloth-config-11.1.136-forge.jar",
-                    "id": "5729105",
+                    "url": "https://edge.forgecdn.net/files/10271/108/cloth-config-11.1.165-forge.jar",
+                    "id": "10271108",
                     "parent_id": "348521",
                     "hashes": {
-                        "sha1": "c65d07748acc57ceb45d53b3964368b84f34d54f",
-                        "md5": "ca5de5acbcb4a30c010aa6953bd7ef53"
+                        "sha1": "9649282f21d2c8c5a9b7be819b42a68f16fb4194",
+                        "md5": "ca737dd558784b294b463cae77eea041"
                     },
                     "required_dependencies": [],
-                    "size": 1181413,
-                    "date_published": "2024-09-16T17:13:48.940Z"
+                    "size": 1182234,
+                    "date_published": "2026-12-13T10:21:32.797Z"
                 }
             ]
         },
@@ -450,7 +448,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "collective-1.20.1-8.92.jar",
+                    "file_name": "collective-1.20.1-9.7.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -461,16 +459,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10185/699/collective-1.20.1-8.92.jar",
-                    "id": "10185699",
+                    "url": "https://edge.forgecdn.net/files/10507/202/collective-1.20.1-9.7.jar",
+                    "id": "10507202",
                     "parent_id": "342584",
                     "hashes": {
-                        "sha1": "3207ff285cc64ead1bf92da85cc88e4b2e48495b",
-                        "md5": "ce0a9ad56be6d767d2cddf3bf66f74ae"
+                        "sha1": "5f85c09ab74b790b817ff69311a5f079eb80fab8",
+                        "md5": "884066b4a0e4de65462adf5186f60da2"
                     },
                     "required_dependencies": [],
-                    "size": 1178079,
-                    "date_published": "2026-12-10T10:05:41.333Z"
+                    "size": 1241544,
+                    "date_published": "2026-12-21T18:45:21.133Z"
                 }
             ]
         },
@@ -714,7 +712,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "cupboard-1.20.1-4.2.jar",
+                    "file_name": "cupboard-1.20.1-4.4.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -723,16 +721,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8889/41/cupboard-1.20.1-4.2.jar",
-                    "id": "8889041",
+                    "url": "https://edge.forgecdn.net/files/10474/12/cupboard-1.20.1-4.4.jar",
+                    "id": "10474012",
                     "parent_id": "326652",
                     "hashes": {
-                        "sha1": "db25dfc4935b7f1bde62c69f13a7b70e2ecd9f2f",
-                        "md5": "c44e0bbce8481bdc54cd859669bc3930"
+                        "sha1": "0e09689ea38ad09680bff6824efc8650ec973f77",
+                        "md5": "725d0e5c3a6c2e1a9f731d1449929fe9"
                     },
                     "required_dependencies": [],
-                    "size": 33422,
-                    "date_published": "2026-09-15T19:17:18.607Z"
+                    "size": 33441,
+                    "date_published": "2026-12-20T17:25:28.650Z"
                 }
             ]
         },
@@ -1160,7 +1158,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "fancymenu_forge_3.11.1_MC_1.20.1.jar",
+                    "file_name": "fancymenu_forge_3.11.2_MC_1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -1168,19 +1166,19 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10089/125/fancymenu_forge_3.11.1_MC_1.20.1.jar",
-                    "id": "10089125",
+                    "url": "https://edge.forgecdn.net/files/10203/511/fancymenu_forge_3.11.2_MC_1.20.1.jar",
+                    "id": "10203511",
                     "parent_id": "367706",
                     "hashes": {
-                        "sha1": "844c908fe88ad88fc320c146a5d474612f72ee6f",
-                        "md5": "390d7d43fe734251f13d697dc13e6ee4"
+                        "sha1": "ab8bbfc5bb7a00284984af02c0c6bb67320de737",
+                        "md5": "e1c5d41ca77764232d33570c7073c6f3"
                     },
                     "required_dependencies": [
                         "938643",
                         "410295"
                     ],
-                    "size": 38096861,
-                    "date_published": "2026-12-06T15:46:27.550Z"
+                    "size": 38146862,
+                    "date_published": "2026-12-10T21:57:52.187Z"
                 }
             ]
         },
@@ -1428,7 +1426,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "gregtech-vaults-0.3.2.jar",
+                    "file_name": "gregtech-vaults-0.3.3.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -1436,18 +1434,18 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10207/324/gregtech-vaults-0.3.2.jar",
-                    "id": "10207324",
+                    "url": "https://edge.forgecdn.net/files/10435/674/gregtech-vaults-0.3.3.jar",
+                    "id": "10435674",
                     "parent_id": "1528586",
                     "hashes": {
-                        "sha1": "50613099d633eca4ed507cdaecd121c8df136117",
-                        "md5": "9015c2a390cc32597cc7bf9c27e85eae"
+                        "sha1": "b6a06673d47835a61570725825a440c7fc1a738e",
+                        "md5": "4980c7317292fcecb3cd6aaa993330f0"
                     },
                     "required_dependencies": [
                         "890405"
                     ],
-                    "size": 221478,
-                    "date_published": "2026-12-11T00:52:19.923Z"
+                    "size": 235640,
+                    "date_published": "2026-12-19T12:36:57.743Z"
                 }
             ]
         },
@@ -1639,6 +1637,43 @@
             ]
         },
         {
+            "pakku_id": "ggnMY5lt07GEIgNM",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "infiniverse"
+            },
+            "name": {
+                "curseforge": "Infiniverse"
+            },
+            "id": {
+                "curseforge": "568341"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "infiniverse-1.20.1-1.0.0.5.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "neoforge",
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/4597/298/infiniverse-1.20.1-1.0.0.5.jar",
+                    "id": "4597298",
+                    "parent_id": "568341",
+                    "hashes": {
+                        "sha1": "8f52ade0e5d2d2e3dfcd85fa3d973f68ae71fa2f",
+                        "md5": "a8511b235bbfb301cb117b828e321c61"
+                    },
+                    "required_dependencies": [],
+                    "size": 26755,
+                    "date_published": "2023-06-19T18:29:22.090Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "oyemNm97kGfw7Lme",
             "type": "MOD",
             "slug": {
@@ -1689,7 +1724,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "Jade-1.20.1-Forge-11.13.3.jar",
+                    "file_name": "Jade-1.20.1-Forge-11.13.4.jar",
                     "mc_versions": [
                         "1.20.1",
                         "1.20"
@@ -1699,16 +1734,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8479/276/Jade-1.20.1-Forge-11.13.3.jar",
-                    "id": "8479276",
+                    "url": "https://edge.forgecdn.net/files/10373/603/Jade-1.20.1-Forge-11.13.4.jar",
+                    "id": "10373603",
                     "parent_id": "324717",
                     "hashes": {
-                        "sha1": "d08e64e66521d69e083c8525f1fc507f1c202384",
-                        "md5": "a53aade6b5915ebe8357abb68cf1f778"
+                        "sha1": "bc2a19b911ac6c7c13db8454cd58e92639ec2bb5",
+                        "md5": "abc927375432e1551d1761ee1643ef23"
                     },
                     "required_dependencies": [],
-                    "size": 553487,
-                    "date_published": "2026-07-21T11:08:31.270Z"
+                    "size": 553523,
+                    "date_published": "2026-12-17T06:26:16.960Z"
                 }
             ]
         },
@@ -2047,7 +2082,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "mezz_config-1.20.1-forge-0.7.3.jar",
+                    "file_name": "mezz_config-1.20.1-forge-0.7.6.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2055,16 +2090,16 @@
                         "forge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/10160/437/mezz_config-1.20.1-forge-0.7.3.jar",
-                    "id": "10160437",
+                    "url": "https://edge.forgecdn.net/files/10459/375/mezz_config-1.20.1-forge-0.7.6.jar",
+                    "id": "10459375",
                     "parent_id": "1689768",
                     "hashes": {
-                        "sha1": "343f826f385ba3b2cddf77a4ecff964dc142fc9b",
-                        "md5": "6c586924f548375cb53b670680fd7d2e"
+                        "sha1": "e41e9c7399c6ea24e3766f7c9f33f6e0711e2783",
+                        "md5": "526dcb31f655c66076d9946469c9680b"
                     },
                     "required_dependencies": [],
-                    "size": 387068,
-                    "date_published": "2026-12-09T10:46:14.960Z"
+                    "size": 386918,
+                    "date_published": "2026-12-20T03:02:57.883Z"
                 }
             ]
         },
@@ -2083,7 +2118,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "modernfix-forge-5.28.9-mc1.20.1.jar",
+                    "file_name": "modernfix-forge-5.28.14-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2091,16 +2126,57 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9861/334/modernfix-forge-5.28.9-mc1.20.1.jar",
-                    "id": "9861334",
+                    "url": "https://edge.forgecdn.net/files/10445/78/modernfix-forge-5.28.14-mc1.20.1.jar",
+                    "id": "10445078",
                     "parent_id": "790626",
                     "hashes": {
-                        "sha1": "3bc9424f39067142bea6852c33cd6e88d8e9adf9",
-                        "md5": "c46ac369764c1b0b09d3602f64dae20b"
+                        "sha1": "569a4145486bb76048b1035cafadda3ef13a05a6",
+                        "md5": "0669fbba94531a91b021d4291e9079c8"
                     },
                     "required_dependencies": [],
-                    "size": 1045690,
-                    "date_published": "2026-11-28T02:07:13.210Z"
+                    "size": 1060906,
+                    "date_published": "2026-12-19T16:29:38.080Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "vi1Rgzo26TyaU7SL",
+            "pakku_links": [
+                "ggnMY5lt07GEIgNM"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "modernspace"
+            },
+            "name": {
+                "curseforge": "ModernSpace"
+            },
+            "id": {
+                "curseforge": "1735000"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "modernspace-0.2.0.jar",
+                    "mc_versions": [
+                        "1.20.1"
+                    ],
+                    "loaders": [
+                        "forge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9116/779/modernspace-0.2.0.jar",
+                    "id": "9116779",
+                    "parent_id": "1735000",
+                    "hashes": {
+                        "sha1": "0431244bbbec0cf1e97e622ed2d2a445021bf663",
+                        "md5": "b771856700c28de523c948276b144893"
+                    },
+                    "required_dependencies": [
+                        "568341"
+                    ],
+                    "size": 221738,
+                    "date_published": "2026-10-10T10:55:34.663Z"
                 }
             ]
         },
@@ -2436,7 +2512,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "passiveshield-1.20.1-4.0.jar",
+                    "file_name": "passiveshield-1.20.1-4.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2447,18 +2523,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9033/339/passiveshield-1.20.1-4.0.jar",
-                    "id": "9033339",
+                    "url": "https://edge.forgecdn.net/files/10476/181/passiveshield-1.20.1-4.1.jar",
+                    "id": "10476181",
                     "parent_id": "447359",
                     "hashes": {
-                        "sha1": "35de09443bcff429e8b06a592446dcae24e46fab",
-                        "md5": "d9e3ecbc4892430c73fd40ec7a9444f0"
+                        "sha1": "7e662fe46d448c10baa288b094491d4eaac1971c",
+                        "md5": "b0b84429f20162fa37b17b3ba3f8e053"
                     },
                     "required_dependencies": [
                         "342584"
                     ],
-                    "size": 34137,
-                    "date_published": "2026-10-02T01:50:51.910Z"
+                    "size": 37564,
+                    "date_published": "2026-12-20T18:44:39.727Z"
                 }
             ]
         },
@@ -2744,7 +2820,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedcore-1.20.1-1.5.47.2523.jar",
+                    "file_name": "sophisticatedcore-1.20.1-1.5.50.2543.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2753,16 +2829,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10158/83/sophisticatedcore-1.20.1-1.5.47.2523.jar",
-                    "id": "10158083",
+                    "url": "https://edge.forgecdn.net/files/10466/961/sophisticatedcore-1.20.1-1.5.50.2543.jar",
+                    "id": "10466961",
                     "parent_id": "618298",
                     "hashes": {
-                        "sha1": "2c3febca1b152c49f842c4ee4a4be33f9afd3e83",
-                        "md5": "e9414e8697038fa7af9420ec05c0e038"
+                        "sha1": "a83b3af76413d712a1189e678e721e004d1667c0",
+                        "md5": "3bff615939f6abe1956f4108116728b9"
                     },
                     "required_dependencies": [],
-                    "size": 1811716,
-                    "date_published": "2026-12-09T08:09:29.523Z"
+                    "size": 1817731,
+                    "date_published": "2026-12-20T12:29:45.917Z"
                 }
             ]
         },
@@ -2898,7 +2974,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "supermartijn642corelib-1.1.27-forge-mc1.20.1.jar",
+                    "file_name": "supermartijn642corelib-1.1.29-forge-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20.1",
                         "1.20"
@@ -2907,16 +2983,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10099/173/supermartijn642corelib-1.1.27-forge-mc1.20.1.jar",
-                    "id": "10099173",
+                    "url": "https://edge.forgecdn.net/files/10414/28/supermartijn642corelib-1.1.29-forge-mc1.20.1.jar",
+                    "id": "10414028",
                     "parent_id": "454372",
                     "hashes": {
-                        "sha1": "e2218c2f3381f395149f40a72aa8598a3c6f70e6",
-                        "md5": "d6a9efd48ed276248c61d83f30b235c8"
+                        "sha1": "745ea853245c8629f74575ceed84634229a7001e",
+                        "md5": "baec024f24df9cc59ad39f280be5a96e"
                     },
                     "required_dependencies": [],
-                    "size": 783485,
-                    "date_published": "2026-12-06T22:30:20.110Z"
+                    "size": 784734,
+                    "date_published": "2026-12-18T15:34:14.293Z"
                 }
             ]
         },

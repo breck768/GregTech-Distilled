@@ -304,6 +304,31 @@
 			x: 0.5d
 			y: 13.5d
 		}
+		{
+			dependencies: ["239AD3780D4E2D50"]
+			description: [
+				"Space Stations are the closest this pack has to a Void Dimension. They are are blank dimensions in the orbit of celestial."
+				""
+				"To access one, you first need to actually build a station. This is done with the Space Station Packager, a similar multiblock to the Rocket Scanner. Once you construct the multiblock, you can build a small starter space station in the confines. The Space Station you build on the surface can be simple, you can freely expand it once it gets deployed into orbit."
+				""
+				"{@pagebreak}"
+				"You have two primary options for designing a Space Station. You can either build an enclosed station and spend power and oxygen running an Oxygen Spreader to create a breathable space, or use your space suit as life support and build a lawn base style Space Station. The former has more upkeep and is more complicated to build, while the latter is much easier to build, but there is no way to automatically keep your oxygen stocked in a suit, so you will need to top off your oxygen supply every 6 hours or so."
+				""
+				"{@pagebreak}"
+				"Once you have constructed your initial Space Station within the multiblock, open the GUI and place an ID card with the specified orbit location, and place a Space Station Package item next to it. Clicking Pack station will remove the Station from the world, and return it to you in the form of a packed Station in the GUI, as well as a Locking Chip. Place the Station and the Locking Chip into the GUI of a rocket, and board and launch the rocket. This will bring you to the Space Station dimension and place the saved station. Remember to brake the descent!"
+			]
+			icon: "gcyr:empty_satellite"
+			id: "2835F856A1AC43AB"
+			size: 2.0d
+			tasks: [{
+				dimension: "gcyr:luna_orbit"
+				id: "1BEBAE6444017A0A"
+				title: "Space Station"
+				type: "dimension"
+			}]
+			x: -5.0d
+			y: 11.0d
+		}
 	]
 	subtitle: ["The one place that hasnt been corrupted by Capitalism"]
 	title: "Space"
