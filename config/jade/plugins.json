@@ -76,6 +76,9 @@
     "parallel_info": true,
     "data_bank": true
   },
+  "gregtechvaults": {
+    "vault_info": true
+  },
   "jade": {
     "coordinates.rel": false,
     "distance": false,

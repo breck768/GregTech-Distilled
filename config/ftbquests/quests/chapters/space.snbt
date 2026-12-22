@@ -307,6 +307,9 @@
 		{
 			dependencies: ["239AD3780D4E2D50"]
 			description: [
+				"what the fuck are you doing here"
+				"space stations are kinda buggy so ill reinstate this quest when they arent lmao"
+				"{@pagebreak}"
 				"Space Stations are the closest this pack has to a Void Dimension. They are are blank dimensions in the orbit of celestial."
 				""
 				"To access one, you first need to actually build a station. This is done with the Space Station Packager, a similar multiblock to the Rocket Scanner. Once you construct the multiblock, you can build a small starter space station in the confines. The Space Station you build on the surface can be simple, you can freely expand it once it gets deployed into orbit."
@@ -319,6 +322,7 @@
 			]
 			icon: "gcyr:empty_satellite"
 			id: "2835F856A1AC43AB"
+			invisible: true
 			size: 2.0d
 			tasks: [{
 				dimension: "gcyr:luna_orbit"
@@ -326,7 +330,27 @@
 				title: "Space Station"
 				type: "dimension"
 			}]
-			x: -5.0d
+			x: 3.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["239AD3780D4E2D50"]
+			description: [
+				"Gregicality Rocketry Space Stations are currently somewhat buggy, so for now, the Personal Dimension ported from GTNH will satiate your Void Dimension needs!"
+				""
+				"It offers plently of customization options when creating the dimension, and you can still change things like sky color, time of day, or weather after creation. Place it down to create a dimension, clicking the placed block serves as the portal."
+				""
+				"&8This will be made uncraftable if/when GCYR space stations aren't as buggy."
+				"&8probably its pretty sick tbf"
+			]
+			id: "6DD184B1F46AB6D3"
+			size: 2.0d
+			tasks: [{
+				id: "35CA546B0BED748B"
+				item: "modernspace:personal_space_portal"
+				type: "item"
+			}]
+			x: -4.0d
 			y: 11.0d
 		}
 	]
