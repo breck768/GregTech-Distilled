@@ -584,5 +584,6 @@
 			y: -0.5d
 		}
 	]
+	subtitle: ["Sticks and Stones"]
 	title: "&7Origin"
 }

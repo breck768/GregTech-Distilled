@@ -30,7 +30,6 @@
 			]
 			id: "187B4FF27E60B72E"
 			size: 2.0d
-			subtitle: "README.md"
 			tasks: [{
 				id: "746BD7D6B6D0C57C"
 				title: "What am I looking at?"
@@ -764,5 +763,6 @@
 			y: 4.5d
 		}
 	]
+	subtitle: ["Technology"]
 	title: "Circuit Progression"
 }

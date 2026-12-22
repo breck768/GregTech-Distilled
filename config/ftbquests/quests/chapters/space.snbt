@@ -1,0 +1,286 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "space"
+	group: "0F45EAB5FD870311"
+	icon: "gcyr:gps_satellite"
+	id: "6924263132A45D9C"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Space, more specifically the extraterrestrial planets that reside in it, are the key to advancing technology."
+				""
+				"Unfortunately, it isn't free, so you'll need a few things to get started."
+			]
+			icon: "gcyr:gps_satellite"
+			id: "63D163C758067CE3"
+			size: 4.0d
+			tasks: [{
+				id: "411589606AE18FF5"
+				type: "checkmark"
+			}]
+			title: "Space"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5382D0EB2EBD9F3C"]
+			description: [
+				"Congratulations! You are now are Space Faring Civilization. "
+				"So, what can you do here?"
+			]
+			icon: "gcyr:luna_marker"
+			id: "239AD3780D4E2D50"
+			size: 2.0d
+			subtitle: "Luna"
+			tasks: [{
+				dimension: "gcyr:luna"
+				id: "6B08F7B1EAC469DF"
+				type: "dimension"
+			}]
+			title: "The Moon"
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["63D163C758067CE3"]
+			description: [
+				"The Rocket Scanner allows you to build rockets in the world and convert them to functioning rockets."
+				""
+				"The size of the multiblock itself is customizable. The launch platform must be an odd number length, but can be any number of blocks deep greater than 3. If you want to keep it simple, just build a base of NxN where N is an odd number of 3 or more. (3x3, 5x5, 7x7, etc.)"
+				""
+				"The Stainless Steel Frame pillar determines the height. It can be as small as 1, or as tall as 14. The height of the rocket that you build can extend one block higher than the height of the pillar, so a maximum height rocket is 15 blocks."
+				""
+				"If the multiblock is behaving weirdly while building, try breaking and replacing the controller. If it detects a valid sturcture, it wont update the structure again automatically, which can cause issues when building the multiblock itself."
+			]
+			id: "2B73C968B0442B22"
+			tasks: [
+				{
+					id: "440972BE07BEE84C"
+					item: "gcyr:rocket_scanner"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "653215BDF8AA8960"
+					item: "gcyr:launch_pad"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "07ACC84FE325D25F"
+					item: { Count: 5, id: "gtceu:stainless_steel_frame" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2B73C968B0442B22"]
+			description: [
+				"Once your Rocket Scanner is constructed, you can build a rocket inside those confines."
+				""
+				"A rocket, at minimum, requires 3 things:"
+				" - Rocket Motors, which generate thrust, using..."
+				" - Fuel Tanks, which hold fuel,"
+				" - A Seat, so that you can sit on the rocket"
+				""
+				"Each Rocket Motor adds thrust to the rocket, which is reduced based on the weight of the rocket itself. Every block adds weight, so the more you add to your rocket, the more thrusters you need. If the rocket displays a negative thrust value in the GUI, it is too heavy and cannot launch. To bring it up to a positive value, you need to either remove weight or add Rocket Motors."
+				""
+				"Fuel tanks determine how much fuel a rocket can hold, with each tier of tank holding more fuel. More and more fuel is required for further and further targets, and fuel is consumed quicker for heavier rockets."
+				""
+				"The seat can be placed virtually anywhere. When the rocket is scanned, it turns into a large entity, and clicking on it places you directly onto the seat."
+				"{@pagebreak}"
+				"Building an aesthetic rocket while balancing thrust and fuel can be a fun challenge, but if you just want a functioning rocket, the multiblock preview for the rocket scanner shows a bare minimum rocket that only uses the three requirements, and can travel anywhere given that the components are of the appropriate tier."
+			]
+			id: "25482E6CC8F67C8C"
+			tasks: [
+				{
+					id: "52B52937C5C8E1AA"
+					item: "gcyr:basic_rocket_motor"
+					type: "item"
+				}
+				{
+					id: "0B5DE18FA5491EF0"
+					item: "gcyr:basic_fuel_tank"
+					type: "item"
+				}
+				{
+					id: "5955C5E842FC7D29"
+					item: "gcyr:seat"
+					type: "item"
+				}
+			]
+			title: "Building the Rocket"
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["25482E6CC8F67C8C"]
+			description: [
+				"Now that you have a way to escape the atmosphere, you need a way to survive the trip."
+				""
+				"The Space Suit allows you to survive in space, and also provides oxygen. Each part is made of Space Fabric and EV Circuits."
+				""
+				"The Chestplate needs to carry oxygen that you supply. You can fill it like a tank, clicking phyiscal fluid containers to fill it or in a machine GUI, or it can be filled in a Canning Machine with regular oxygen in the fluid slot. Topping off the Oxygen supply of the chestplate is more than sufficient, 16 buckets of Oxygen is good for 6.6 real world hours of breathing time."
+				""
+				"If you do not wish to give up your existing armor, you can combine it with this suit by placing a Space Suit Upgrade smithing template, a piece of armor, and the corresponding space suit piece, in a Smithing Table to apply the functionality of the suit to the armor. "
+			]
+			id: "2FAF098C63CA7BF5"
+			tasks: [
+				{
+					id: "1A1F5ABC1C311A13"
+					item: {
+						Count: 1
+						id: "gcyr:space_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "02A1208B55A6834C"
+					item: {
+						Count: 1
+						id: "gcyr:space_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2C678DD5B48FC8C3"
+					item: {
+						Count: 1
+						id: "gcyr:space_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "42C38FB1057589CD"
+					item: {
+						Count: 1
+						id: "gcyr:space_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Space Suit"
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["25482E6CC8F67C8C"]
+			description: [
+				"The rocket does not fly on its own, it needs fuel to take off."
+				"Base GregTech offers a combustible Rocket Fuel fluid, which is the most efficient fluid for actually fueling rockets. If you check the EMI tab for rocket fuels, you will also notice that the rocket accepts Gasoline, Diesel, and two different forms of Hydrogen. All of these are acceptible, but you will certainly want to automate or batch Rocket Fuel for this purpose, as it is vastly superior to the alternatives, easy to passive, and is virtually required for some longer distance trips. Early on, however, the regular Hydrogen Gas option will suffice, the example rocket given by the mod through EMI filled up with Hydrogen will sufcice for a round trip to and from the Moon, &oif&r you don't waste too much on softening your landing."
+			]
+			id: "4101254F8327F17A"
+			tasks: [{
+				id: "1AC3F4DA7D3FF678"
+				item: "gtceu:rocket_fuel_bucket"
+				type: "item"
+			}]
+			title: "Fueling the Rocket"
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["25482E6CC8F67C8C"]
+			description: [
+				"A rocket doesn't know where you want it to go, you need to program it to fly to a specific destination."
+				""
+				"The Magnet-strip Identification Chip allows you to specify the destination of a rocket. After crafting it, right click it to open a GUI that shows all available targets for a rocket. The different targets note different required tiers, which require higher tiers of Rocket Motors and Fuel Tanks to satisfy. Currently, you can only travel to and from the Moon from Earth, and any space stations you decide to build there."
+				""
+				"Once done, place the chip into the left item slot of the rocket GUI. The chip is not consumed, so you will only ever need to make one."
+			]
+			id: "33ECE050C1F6C171"
+			tasks: [{
+				id: "4F9B9CE8B4C088D9"
+				item: {
+					Count: 1
+					id: "gcyr:id_chip"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"33ECE050C1F6C171"
+				"2FAF098C63CA7BF5"
+				"4101254F8327F17A"
+			]
+			description: [
+				"Once you have assembled a rocket that has positive thrust and is topped off with fuel, are wearing some form of a Space Suit with oxygen, and have a destination set, you are ready for interstellar travel. When you are ready, you can board the rocket and click LAUNCH. Be sure to keep all hands and feet inside the ride at all times!"
+				""
+				"As alluded to earlier, you do need to manually brake the rocket on descent by burning extra fuel. This is done by holding the Jump key as you load in. The rocket will not &ovisibly&r slow down, but as long as youre constantly braking starting from a few seconds before you land, you should be fine. If you heeded my advice and are using proper Rocket Fuel, you can probably brake the whole way down with little downside to be safe."
+				""
+				"Once you land, the rocket is intact, and you can reprogram the ID chip to get back home. Launching and landing works the same."
+				""
+				"Good luck!"
+			]
+			icon: "gcyr:laser_satellite"
+			id: "5382D0EB2EBD9F3C"
+			tasks: [{
+				id: "6E600B19A2F1AB52"
+				title: "Pre Launch Information"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["239AD3780D4E2D50"]
+			description: ["The Moon offers the Bauxite veins found in the End, but they are more dense here, and crucially, Bedrock Veins can also be found."]
+			id: "6F1B7E94CECDFF8F"
+			tasks: [
+				{
+					id: "7003DC1DCFE13E45"
+					item: "gtceu:raw_bauxite"
+					type: "item"
+				}
+				{
+					id: "67AD48F4EA14A608"
+					item: "gtceu:raw_ilmenite"
+					type: "item"
+				}
+				{
+					id: "43078D2DB57A943C"
+					item: "gtceu:raw_aluminium"
+					type: "item"
+				}
+			]
+			title: "Aluminium Galore!"
+			x: -0.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["239AD3780D4E2D50"]
+			description: ["The Moon also houses Certus Quartz veins, meaning you finally have access to AE2!"]
+			id: "78928019053B7ABB"
+			tasks: [{
+				id: "7A29910BCC945EF2"
+				item: "gtceu:certus_quartz_gem"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 13.5d
+		}
+	]
+	subtitle: ["The one place that hasnt been corrupted by Capitalism"]
+	title: "Space"
+}

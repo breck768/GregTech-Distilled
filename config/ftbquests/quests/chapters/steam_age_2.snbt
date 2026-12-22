@@ -347,7 +347,20 @@
 		{
 			dependencies: ["5C4AB4A662495496"]
 			description: ["The &bGregTech&r logistics system is comprised of two things, Item/Fluid pipes and Covers. The following quests go into more detail."]
-			icon: "gtceu:lv_robot_arm"
+			icon: {
+				Count: 1
+				id: "gtceu:wrought_iron_screwdriver"
+				tag: {
+					Damage: 0
+					DisallowContainerItem: 0b
+					GT.Behaviours: { }
+					GT.Tool: {
+						DefaultEnchantments: [ ]
+						MaxDamage: 383
+					}
+					HideFlags: 2
+				}
+			}
 			id: "27C583BEDD47FC27"
 			size: 1.25d
 			subtitle: "Budget AE2"
@@ -1367,5 +1380,6 @@
 			y: -2.5d
 		}
 	]
+	subtitle: ["The Basis of Industry"]
 	title: "&8Ultra Low Voltage&7/&fSteam"
 }

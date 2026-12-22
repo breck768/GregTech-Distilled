@@ -164,7 +164,7 @@
 			}]
 			title: "GregTech Energy/Machine Info Dump"
 			x: 2.5d
-			y: 0.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["79EBCF054AB055AA"]
@@ -1035,5 +1035,6 @@
 			y: -2.0d
 		}
 	]
+	subtitle: ["The Factory Grows!"]
 	title: "&7Low Voltage"
 }

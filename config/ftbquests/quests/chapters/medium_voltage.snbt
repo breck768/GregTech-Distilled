@@ -8,5 +8,6 @@
 	order_index: 3
 	quest_links: [ ]
 	quests: [ ]
+	subtitle: ["Tricking Rocks into Thinking"]
 	title: "&bMedium Voltage"
 }
