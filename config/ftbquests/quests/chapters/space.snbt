@@ -17,10 +17,30 @@
 			icon: "gcyr:gps_satellite"
 			id: "63D163C758067CE3"
 			size: 4.0d
-			tasks: [{
-				id: "411589606AE18FF5"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5D7E4B56C49EA568"
+					item: "gtceu:titanium_plate"
+					type: "item"
+				}
+				{
+					id: "7D98597D39720C33"
+					item: {
+						Count: 1
+						id: "ftbfiltersystem:smart_filter"
+						tag: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(gtceu:circuits/ev)"
+						}
+					}
+					title: "Any #gtceu:circuits/ev"
+					type: "item"
+				}
+				{
+					id: "796B28CC39471C4D"
+					item: "gtceu:ev_machine_hull"
+					type: "item"
+				}
+			]
 			title: "Space"
 			x: 0.0d
 			y: 0.0d
@@ -270,7 +290,11 @@
 		}
 		{
 			dependencies: ["239AD3780D4E2D50"]
-			description: ["The Moon also houses Certus Quartz veins, meaning you finally have access to AE2!"]
+			description: [
+				"The Moon also houses Certus Quartz veins, meaning you finally have access to AE2!"
+				""
+				"Other than Certus, the various Presses can be obtained through Laser Engraver recipes, and Sky Stone Dust can be sourced from Lunar Stone."
+			]
 			id: "78928019053B7ABB"
 			tasks: [{
 				id: "7A29910BCC945EF2"

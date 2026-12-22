@@ -39,7 +39,7 @@
 			}]
 			title: "Discord Server"
 			x: 0.0d
-			y: -3.0d
+			y: -3.5d
 		}
 		{
 			description: ["This chapter contains any information you should know about upfront."]
@@ -304,6 +304,20 @@
 			}]
 			x: -3.0d
 			y: -1.5d
+		}
+		{
+			dependencies: ["071A387593153E20"]
+			dependency_requirement: "one_completed"
+			description: ["AE2 Meteors have been disabled. Everything they offered can be sourced from the Moon. AE2 is gated behind Early-Mid EV in this pack."]
+			icon: "ae2:sky_stone_block"
+			id: "2C0E56B833256FD1"
+			tasks: [{
+				id: "72105E4EAA7D43DB"
+				title: "AE2 Meteors?"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -3.0d
 		}
 	]
 	subtitle: ["README.md"]
