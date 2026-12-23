@@ -5,7 +5,9 @@
         "config",
         "kubejs",
         "defaultconfigs",
-        "fancymenu_data"
+        "fancymenu_data",
+        "resourcepacks/monospace-seven-1.20.zip",
+        "resourcepacks/C4Music_v4.2.zip"
     ],
     "projects": {
         "emi": {
