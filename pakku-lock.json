@@ -448,7 +448,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "collective-1.20.1-9.7.jar",
+                    "file_name": "collective-1.20.1-9.8.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -459,16 +459,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10507/202/collective-1.20.1-9.7.jar",
-                    "id": "10507202",
+                    "url": "https://edge.forgecdn.net/files/10554/874/collective-1.20.1-9.8.jar",
+                    "id": "10554874",
                     "parent_id": "342584",
                     "hashes": {
-                        "sha1": "5f85c09ab74b790b817ff69311a5f079eb80fab8",
-                        "md5": "884066b4a0e4de65462adf5186f60da2"
+                        "sha1": "ccefd80941af6795af993011731fe4f2cb598475",
+                        "md5": "490ba8c9dc87239f8a5e608560fa00f6"
                     },
                     "required_dependencies": [],
-                    "size": 1241544,
-                    "date_published": "2026-12-21T18:45:21.133Z"
+                    "size": 1244983,
+                    "date_published": "2026-12-23T16:43:08.583Z"
                 }
             ]
         },
@@ -1527,39 +1527,6 @@
             ]
         },
         {
-            "pakku_id": "cKJJNkMmD6QLeLWW",
-            "type": "RESOURCE_PACK",
-            "slug": {
-                "curseforge": "gtceu-programmer-art"
-            },
-            "name": {
-                "curseforge": "Gregtech CEu Modern Programmer Art"
-            },
-            "id": {
-                "curseforge": "950859"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "Gregtech_CEu_Modern_Programmer_Art.zip",
-                    "mc_versions": [
-                        "1.20.1"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7703/521/Gregtech_CEu_Modern_Programmer_Art.zip",
-                    "id": "7703521",
-                    "parent_id": "950859",
-                    "hashes": {
-                        "sha1": "164bf1f059e390e1eff05756a3eb9c005a0c37ea",
-                        "md5": "0c0ab9403fc2cdba4dc5ad830d25d327"
-                    },
-                    "required_dependencies": [],
-                    "size": 4005548,
-                    "date_published": "2026-03-03T00:50:45.930Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "8Rtvxws7orqtTBQz",
             "type": "MOD",
             "slug": {
@@ -2118,7 +2085,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "modernfix-forge-5.28.14-mc1.20.1.jar",
+                    "file_name": "modernfix-forge-5.29.0-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20.1"
                     ],
@@ -2126,16 +2093,16 @@
                         "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10445/78/modernfix-forge-5.28.14-mc1.20.1.jar",
-                    "id": "10445078",
+                    "url": "https://edge.forgecdn.net/files/10532/219/modernfix-forge-5.29.0-mc1.20.1.jar",
+                    "id": "10532219",
                     "parent_id": "790626",
                     "hashes": {
-                        "sha1": "569a4145486bb76048b1035cafadda3ef13a05a6",
-                        "md5": "0669fbba94531a91b021d4291e9079c8"
+                        "sha1": "121ed29b11e2bdf08f3e588acd9bd5f6e4b965eb",
+                        "md5": "f6aff68a8e35657a7f9a8ce9bf4ec443"
                     },
                     "required_dependencies": [],
-                    "size": 1060906,
-                    "date_published": "2026-12-19T16:29:38.080Z"
+                    "size": 1047309,
+                    "date_published": "2026-12-22T18:47:49.657Z"
                 }
             ]
         },
@@ -2936,26 +2903,25 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+                    "file_name": "supermartijn642configlib-1.1.8.1-forge-mc1.20.1.jar",
                     "mc_versions": [
                         "1.20.1",
                         "1.20"
                     ],
                     "loaders": [
-                        "forge",
-                        "neoforge"
+                        "forge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/4715/408/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
-                    "id": "4715408",
+                    "url": "https://edge.forgecdn.net/files/10553/171/supermartijn642configlib-1.1.8.1-forge-mc1.20.1.jar",
+                    "id": "10553171",
                     "parent_id": "438332",
                     "hashes": {
-                        "sha1": "f80f9eed728966adcfbcc848633e789645057281",
-                        "md5": "cbece61946d4e059e90806c19dd66082"
+                        "sha1": "5bb8014fa7fd0c48d6284aa7a6dbce5f1ff43d4c",
+                        "md5": "3d8efcf08c9682ce594716397363b72c"
                     },
                     "required_dependencies": [],
-                    "size": 206584,
-                    "date_published": "2023-08-21T13:15:54.190Z"
+                    "size": 391879,
+                    "date_published": "2026-12-23T15:06:25.017Z"
                 }
             ]
         },

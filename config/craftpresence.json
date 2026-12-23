@@ -12,7 +12,7 @@
     "detectDimensionData": true,
     "detectWorldData": true,
     "clientId": "450485984333660181",
-    "defaultIcon": "grass",
+    "defaultIcon": "pack_png",
     "enableJoinRequests": false,
     "preferredClientLevel": 3,
     "resetTimeOnInit": false,
@@ -27,10 +27,44 @@
     }
   },
   "dimensionSettings": {
-    "fallbackDimensionIcon": "unknown",
+    "fallbackDimensionIcon": "grass",
     "dimensionData": {
       "default": {
         "textOverride": "In the {dimension.name}"
+      },
+      "the_nether": {
+        "textOverride": "In the Nether",
+        "iconOverride": "nether"
+      },
+      "venus": {
+        "textOverride": "On Venus"
+      },
+      "proxima_centauri_b": {
+        "textOverride": "On Proxima Centauri B"
+      },
+      "mars": {
+        "textOverride": "On Mars"
+      },
+      "mercury": {
+        "textOverride": "On Mercury"
+      },
+      "overworld": {
+        "textOverride": "In the {dimension.name}",
+        "iconOverride": "pack_png"
+      },
+      "the_end": {
+        "textOverride": "In The End",
+        "iconOverride": "the_end"
+      },
+      "luna": {
+        "textOverride": "In the {dimension.name}",
+        "iconOverride": "stone"
+      },
+      "personal_space": {
+        "textOverride": "In their Personal Dimension"
+      },
+      "space": {
+        "textOverride": "Floating in Space"
       }
     }
   },
@@ -108,7 +142,7 @@
     "stripTranslationColors": false,
     "stripTranslationFormatting": false,
     "stripExtraGuiElements": false,
-    "configKeyCode": -1
+    "configKeyCode": 269
   },
   "displaySettings": {
     "presenceData": {
@@ -120,9 +154,9 @@
       "partyPrivacy": 1,
       "details": "{getFirst(menu.message, dimension.message)}",
       "detailsUrl": "",
-      "gameState": "{getOrDefault(server.message)} {getOrDefault(pack.name)}",
+      "gameState": "",
       "gameStateUrl": "",
-      "appName": "",
+      "appName": "GregTech: Distilled",
       "largeImageKey": "{getFirst(menu.icon, dimension.icon)}",
       "largeImageText": "{getFirst(menu.message, dimension.message)}",
       "largeImageUrl": "",
